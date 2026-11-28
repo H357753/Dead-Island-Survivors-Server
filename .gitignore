@@ -1,3 +1,33 @@
+# 运行时可再生
+logs/
+.tmp/
+.tools/
+.dsh_verify/
+
+# 构建产物（可重新生成，保留在盘上但不入库）
+server-go/dead-island-server.exe
+server-go/dead-island-panel.exe
+server-go/*.exe~
+gamedata/build/
+
+# Python 字节码
+__pycache__/
+tools/
+
+# 客户端产物（体积大，按需分发）
+patched/
+apk/
+dist-apk/
+
+# 存档与备份（含玩家数据）
+server/
+archive/
+
+# 系统
+*.bat
+Thumbs.db
+desktop.ini
+
 # If you prefer the allow list template instead of the deny list, see community template:
 # https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
 #
