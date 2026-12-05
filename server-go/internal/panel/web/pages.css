@@ -1,0 +1,1678 @@
+/* 页面专用组件样式：概览、物品库、日志、存档、岛屿任务、尸群奖励、商店、
+   玩法参数、平衡、宝箱档位、箱子来源看板、调试。
+   壳层、按钮、输入框、卡片、表格、徽标在 style.css；数值一律引用 tokens.css 的变量。
+   这里只放「只有这个页面才有」的布局，通用外形不要再写第二遍。 */
+
+/* ---------- 占满高度的页面（日志、存档） ---------- */
+
+.page.page-fill { display: none; }
+.page.page-fill.active { display: flex; flex-direction: column; height: calc(100vh - 128px); }
+.page-fill .page-body { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.page-fill .split { flex: 1; min-height: 0; }
+
+/* ---------- 概览 ---------- */
+
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-5); }
+.kpi {
+  position: relative;
+  padding: var(--sp-6) var(--sp-7);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+}
+.kpi::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--accent), #8b5cf6);
+  opacity: .85;
+}
+.kpi-label { display: block; color: var(--muted); font-size: var(--fs-sm); }
+.kpi-value { display: block; margin-top: var(--sp-2); font: 650 var(--fs-xl)/1.1 var(--mono); letter-spacing: -.5px; }
+.kpi-value.small { font-size: 17px; }
+.kpi-foot { display: block; margin-top: var(--sp-1); color: var(--muted); font-size: var(--fs-xs); }
+
+/* 诊断卡片：默认收起。普通玩家不需要看路径与进程号，
+   排查问题的人点开就有，不占首屏。 */
+.diag-card > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  cursor: pointer;
+  list-style: none;
+}
+.diag-card > summary::-webkit-details-marker { display: none; }
+.diag-card > summary::before {
+  content: "▸";
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+.diag-card[open] > summary::before { content: "▾"; }
+.diag-card > summary .section-title { margin: 0; }
+.diag-card > dl.kv,
+.diag-card > .section-title,
+.diag-card > .table-wrap { margin-top: var(--sp-5); }
+
+/* 概览上半区：资源/环境两栏，窄屏自动堆叠。 */
+.overview-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--sp-6); margin-top: var(--sp-6); }
+/* 概览下半区是两张通栏卡片，间隔与 .overview-grid 一致。
+   原先靠两个内联 margin-top:14px 撑开，宽度一变就与上面那排对不齐。 */
+.card.stack-card { margin-top: var(--sp-6); }
+
+.quick-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); }
+.quick-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--sp-4) var(--sp-5);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--card-soft);
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.quick-item:hover { border-color: var(--accent-line); background: var(--accent-soft); }
+.quick-item b { font-size: var(--fs-base); font-weight: 620; }
+.quick-item span { color: var(--muted); font-size: var(--fs-sm); }
+
+.recent-log { display: flex; flex-direction: column; gap: var(--sp-1); max-height: 190px; overflow: auto; }
+.recent-row { display: flex; gap: var(--sp-3); padding: var(--sp-1) var(--sp-2); border-radius: var(--r-sm); font-size: var(--fs-sm); }
+.recent-row:hover { background: var(--card-soft); }
+.recent-row .t { flex: 0 0 68px; color: var(--muted); font-family: var(--mono); font-size: var(--fs-xs); }
+.recent-row .lv { flex: 0 0 34px; color: var(--muted); font-weight: 600; }
+.recent-row .msg { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-soft); }
+.recent-row.lv-ERR .lv { color: var(--err); }
+
+/* ---------- 物品库 ----------
+   从「卡片网格 + 弹窗改值」改成「分组行列表 + 行内直接改」：
+   常态是几十件要找、要改，网格里点开弹窗、改、点写入、关掉是四步；
+   行列表一行一件、数字就地可改，一屏能扫完也更方便对比。
+   稀有度色条仍在行首，等级/卡数/数量是输入框而不是只读文本。 */
+
+/* 列模板只在 .item-grid 这一处定义，表头与数据行都引用 --item-cols：
+   改列宽只改一个变量，不会出现「表头 470px / 行 468.67px」这种错位。
+   首列给 minmax(0, 1fr)，名称列吃掉容器的剩余宽度，于是行右缘始终贴着
+   列表容器的右缘——早先是 minmax(0, 520px) + max-width: 900px，等于把整行
+   钉死在 900px，宽窗口下右边空出大半屏，鼠标上下扫要来回横跳。
+   代价是宽窗口里名字与数字之间距离变大：这是「跟随容器」换来的，
+   比右侧一整块死白可接受，也保住了行内四个数字列定宽的对齐。
+   窄窗口不另写模板，只在文末响应式段里改这一个变量的值。 */
+.item-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  --item-cols: minmax(0, 1fr) 84px 84px 96px 104px;
+  --item-gap: var(--sp-4);
+  --item-pad-l: var(--sp-5);
+  --item-pad-r: var(--sp-4);
+}
+
+/* 表头与数据行共用同一套列模板、列间距与左右留白。
+   行有 1px 边框而表头没有，会让两者的内容盒差 2px → 1fr 算出的列宽不一致，
+   所以表头也补一圈同宽的透明边框，只把底边染成实线当分隔。 */
+.item-head,
+.item-row {
+  display: grid;
+  grid-template-columns: var(--item-cols);
+  column-gap: var(--item-gap);
+  padding-right: var(--item-pad-r);
+  padding-left: var(--item-pad-l);
+}
+
+.item-head {
+  margin-top: var(--sp-3);
+  padding-top: var(--sp-2);
+  padding-bottom: var(--sp-2);
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  border: 1px solid transparent;
+  border-bottom-color: var(--line);
+}
+.item-head > span:not(:first-child) { text-align: right; }
+
+/* 一行一件物品。整行可点（打开详情），但数字区单独接管点击不冒泡。
+   列模板 / 列间距 / 左右留白都来自 .item-grid 上的 --item-* 变量，
+   这里只补行自身的视觉，不再重写 grid-template-columns。 */
+.item-row {
+  position: relative;
+  align-items: center;
+  padding-top: var(--sp-3);
+  padding-bottom: var(--sp-3);
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  background: var(--card);
+  font-size: var(--fs-base);
+  cursor: pointer;
+}
+.item-row::before {
+  content: "";
+  position: absolute;
+  inset: 6px auto 6px 0;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--r0);
+}
+.item-row.r1::before { background: var(--r1); }
+.item-row.r2::before { background: var(--r2); }
+.item-row.r3::before { background: var(--r3); }
+.item-row:hover { border-color: var(--line-strong); background: var(--card-soft); }
+.item-row.deprecated { opacity: .5; }
+
+/* 名称列：中文名 + 一行小字。名字与状态标签同一行，标签不占第二行。 */
+.item-main { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.item-name-line { display: flex; align-items: center; gap: var(--sp-2); min-width: 0; }
+.item-name {
+  font-size: var(--fs-base);
+  font-weight: 600;
+  line-height: var(--lh-tight);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* 状态小标签：译名补全、已废弃。只在这些情况才出现，常态行没有它。 */
+.item-tag {
+  flex: 0 0 auto;
+  padding: 0 var(--sp-2);
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  color: var(--muted);
+  font-size: var(--fs-xs);
+  line-height: 1.5;
+}
+.item-tag.warn { border-color: color-mix(in srgb, var(--warn) 40%, transparent); color: var(--warn); }
+.item-sub {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 行内数字输入：像表格里的可编辑格，聚焦前几乎看不见边框。 */
+.item-cell { display: flex; justify-content: flex-end; align-items: center; gap: var(--sp-1); }
+.item-num {
+  width: 100%;
+  height: var(--h-mini);
+  padding: 0 var(--sp-2);
+  border: 1px solid transparent;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--text);
+  font: var(--fs-base) var(--mono);
+  text-align: right;
+}
+.item-num:hover { border-color: var(--line); }
+.item-num:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: var(--card);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+.item-num.dirty { border-color: var(--warn); background: var(--warn-soft); }
+/* 这一类没有这个维度时留白而不是禁用置灰：一排灰框只会制造噪音。 */
+.item-num.off { border: 0; background: transparent; color: var(--muted); cursor: default; }
+
+/* 数量列的快捷值按钮：平时几乎看不见，悬停该行才显形，不抢数字的位置。 */
+.amount-cell { position: relative; padding-right: 18px; }
+.quick-btn {
+  position: absolute;
+  right: -2px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: transparent;
+  color: var(--muted);
+  font: var(--fs-sm)/1 var(--mono);
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity .12s;
+}
+.item-row:hover .quick-btn,
+.quick-btn:focus { opacity: 1; }
+.quick-btn:hover { background: var(--card-soft); color: var(--text); }
+
+/* 快捷值菜单：挂在 body 上做 fixed 定位，避开行的 overflow 裁切。 */
+.quick-menu {
+  position: fixed;
+  z-index: 45;
+  display: flex;
+  gap: var(--sp-1);
+  padding: var(--sp-2);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-md);
+  background: var(--card);
+  box-shadow: var(--shadow-md);
+}
+.quick-menu .chip { height: var(--h-mini); padding: 0 var(--sp-3); font-family: var(--mono); }
+
+/* 行尾动作：箱子给两个按钮，其它物品留空保持列对齐。 */
+.item-actions { display: flex; justify-content: flex-end; gap: var(--sp-1); }
+.item-actions:empty { min-height: 1px; }
+
+/* 分组标题与行混排：带左侧色条，与 .section-title 同观感。
+   宽度跟随 .item-grid 的列宽：标题行的左右留白与角标留白跟 .item-row 同一套
+   变量，行铺满容器时标题也铺满，不会再出现「标题比行短一截」。
+   只留 2px 差给行自身的边框，标题因此比行右缘多 2px，肉眼看是齐的。 */
+.item-grid > .item-group {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-3);
+  margin: var(--sp-6) 2px var(--sp-1);
+  padding: var(--sp-1) var(--item-pad-r) 0 var(--item-pad-l);
+}
+.item-grid > .item-group:first-child { margin-top: 0; }
+.item-group h3 { display: flex; align-items: center; gap: var(--sp-3); margin: 0; font-size: var(--fs-base); font-weight: 620; }
+.item-group h3 .count { color: var(--muted); font: var(--fs-sm) var(--mono); font-weight: 400; }
+
+/* 旧的卡片样式保留给其它页面（宝箱槽位卡沿用配色），这里只留最小定义。 */
+.item-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+  padding: 11px var(--sp-5) var(--sp-4);
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform .12s, box-shadow .12s, border-color .12s;
+}
+.item-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--r0);
+  opacity: .8;
+}
+.item-card.r1::before { background: var(--r1); }
+.item-card.r2::before { background: var(--r2); }
+.item-card.r3::before { background: var(--r3); }
+.item-card:hover { transform: translateY(-2px); border-color: var(--line-strong); box-shadow: var(--shadow-md); }
+.item-card.owned { background: linear-gradient(180deg, var(--card), var(--card-soft)); }
+.item-card.deprecated { opacity: .5; }
+.item-top { display: flex; align-items: flex-start; gap: var(--sp-3); }
+.item-foot { display: flex; align-items: center; gap: 5px; row-gap: var(--sp-1); flex-wrap: wrap; }
+.item-stat { display: flex; justify-content: flex-end; }
+.item-owned { color: var(--text); font: 600 var(--fs-base) var(--mono); white-space: nowrap; }
+.item-owned.zero { color: var(--muted); font-weight: 400; }
+.item-group > .item-rows { display: grid; grid-template-columns: repeat(auto-fill, minmax(238px, 1fr)); gap: var(--sp-4); }
+
+/* 物品弹窗与快捷值：字段尺寸由 style.css 的 .vform input 统一提供。 */
+.vform { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--sp-6); max-width: 720px; align-items: end; }
+.vform label { display: flex; flex-direction: column; gap: var(--sp-2); color: var(--muted); font-size: var(--fs-base); }
+.quick { display: flex; align-items: center; gap: var(--sp-2); flex-wrap: wrap; margin-top: var(--sp-6); }
+.quick .chip { height: var(--h-mini); font-family: var(--mono); }
+
+/* ---------- 日志 ---------- */
+
+.logbar { display: flex; align-items: center; gap: var(--sp-3); flex-wrap: wrap; padding-bottom: var(--sp-4); }
+.loglist {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--sp-2) 2px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--card);
+  font: var(--fs-sm)/1.55 var(--mono);
+}
+.log { display: flex; gap: var(--sp-3); padding: 2px var(--sp-4); border-left: 3px solid transparent; }
+.log:hover { background: var(--card-soft); }
+.log .t { flex: 0 0 84px; color: var(--muted); }
+.log .lv { flex: 0 0 38px; color: var(--muted); font-weight: 650; }
+.log .msg { flex: 1; min-width: 0; color: var(--text-soft); white-space: pre-wrap; overflow-wrap: anywhere; }
+.log.lv-REQ { border-left-color: #93b4f5; }
+.log.lv-REQ .lv { color: var(--accent); }
+.log.lv-RES { border-left-color: #b9c2cc; }
+.log.lv-SAVE { border-left-color: #c4a5e8; }
+.log.lv-SAVE .lv { color: #8b5cf6; }
+.log.lv-EVT { border-left-color: #7fd1c4; }
+.log.lv-EVT .lv { color: #0d9488; }
+.log.lv-ERR { border-left-color: #e8a3a3; background: color-mix(in srgb, var(--err-soft) 60%, transparent); }
+.log.lv-ERR .lv { color: var(--err); }
+
+/* ---------- 存档 ---------- */
+
+.split { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: var(--sp-6); min-height: 0; }
+.list {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  padding: var(--sp-2);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+}
+.save-filter { padding: var(--sp-1) var(--sp-1) var(--sp-3); }
+.save-items { flex: 1; min-height: 0; overflow: auto; }
+.list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+  padding: 7px var(--sp-4);
+  border-radius: var(--r-md);
+  font-size: var(--fs-base);
+  cursor: pointer;
+}
+.list-item:hover { background: var(--card-soft); }
+.list-item.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.list-item .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.list-item .size { flex: 0 0 auto; color: var(--muted); font: var(--fs-xs) var(--mono); }
+.editor { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.editor-bar { display: flex; align-items: center; gap: var(--sp-3); flex-wrap: wrap; padding-bottom: var(--sp-4); }
+.editor-body { flex: 1; min-height: 0; display: flex; }
+.jsonform {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--sp-5) var(--sp-6);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-card);
+  background: var(--card);
+}
+.jsonform[hidden] { display: none; }
+.jnode { margin-left: var(--sp-5); padding-left: var(--sp-4); border-left: 1px dashed var(--line); }
+.jnode.root { margin-left: 0; padding-left: 0; border-left: 0; }
+.jrow { display: flex; align-items: baseline; gap: var(--sp-3); padding: 3px 0; }
+.jkey { flex: 0 0 190px; overflow-wrap: anywhere; color: var(--text-soft); font: var(--fs-base)/1.6 var(--mono); }
+.jval { flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--sp-2); }
+.jval input[type="text"],
+.jval input[type="number"] { flex: 1; max-width: 460px; height: var(--h-mini); border-radius: var(--r-sm); }
+.jdel {
+  flex: 0 0 auto;
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: 14px/1 var(--mono);
+  cursor: pointer;
+  opacity: .6;
+}
+.jdel:hover { color: var(--err); opacity: 1; }
+.jidx { flex: 0 0 34px; color: var(--muted); font: var(--fs-sm) var(--mono); }
+.jmore { margin: var(--sp-2) 0 0; font-size: var(--fs-base); }
+.jtag { color: var(--muted); font: var(--fs-sm) var(--mono); }
+#save-text {
+  flex: 1;
+  min-height: 0;
+  padding: var(--sp-5) var(--sp-6);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-card);
+  background: var(--card);
+  color: var(--text);
+  font: var(--fs-base)/1.6 var(--mono);
+  resize: none;
+  tab-size: 2;
+}
+#save-text[hidden] { display: none; }
+
+/* ---------- 岛屿任务面板 ---------- */
+
+.island-toolbar { display: flex; align-items: center; gap: var(--sp-4); flex-wrap: wrap; padding: 0 2px var(--sp-5); }
+.island-toolbar select,
+.reward-bar select {
+  height: var(--h-base);
+  padding: 0 var(--sp-4);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-md);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-base);
+}
+.island-toolbar .hint { margin: 0; }
+.island-toolbar > .muted { font-size: var(--fs-base); }
+
+.island-row { cursor: pointer; }
+.island-row:hover td { background: var(--card-soft); }
+.island-current-row td { background: color-mix(in srgb, var(--accent-soft) 55%, transparent); }
+.island-current-row td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.island-cell { display: flex; align-items: center; gap: var(--sp-3); }
+.island-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.row-chev { margin-left: auto; color: var(--muted); font-size: 14px; opacity: .35; }
+.island-row:hover .row-chev { opacity: 1; }
+
+.table-foot { display: flex; align-items: center; gap: var(--sp-4); flex-wrap: wrap; padding: var(--sp-4) 2px 0; }
+.table-foot .hint { margin: 0; }
+
+tr.quest-row > td { padding: 0; background: var(--card-soft); border-bottom: 1px solid var(--line); }
+.quest-panel { padding: var(--sp-6) var(--sp-7) var(--sp-8); box-shadow: inset 3px 0 0 var(--accent); }
+.quest-head { display: flex; align-items: center; gap: var(--sp-4); flex-wrap: wrap; margin-bottom: var(--sp-4); }
+.quest-head h2 { margin: 0; font-size: 14px; font-weight: 650; }
+.quest-head .count { color: var(--muted); font-size: var(--fs-sm); }
+.qstats {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sp-3) 26px;
+  flex-wrap: wrap;
+  padding: var(--sp-3) var(--sp-5);
+  margin-bottom: var(--sp-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--card);
+}
+.qstat-inline { display: inline-flex; align-items: baseline; gap: 7px; }
+.qstat-inline > span { color: var(--muted); font-size: var(--fs-sm); }
+.qstat-inline > b { font: 650 14px/1.2 var(--mono); }
+.qbar { height: 7px; margin: 0 0 var(--sp-6); overflow: hidden; border-radius: var(--r-pill); background: var(--line); }
+/* 进度条宽度是运行时数据，由页面写进 --bar-pct；条的外形固定在这里。 */
+.qbar > i { display: block; width: var(--bar-pct, 0%); height: 100%; border-radius: var(--r-pill); background: linear-gradient(90deg, #3b82f6, #22c55e); }
+.stage-seg { width: fit-content; margin-bottom: var(--sp-3); }
+.stage-seg .seg-btn { height: 28px; font-size: var(--fs-sm); }
+.stage-seg .seg-btn.reached { color: var(--ok); }
+.stage-detail { display: flex; gap: var(--sp-2) 18px; flex-wrap: wrap; margin-bottom: var(--sp-4); color: var(--muted); font-size: var(--fs-sm); }
+.qsec { margin-bottom: var(--sp-6); }
+/* 任务面板的分段标题直接用 .section-title：序号、色条、计数三处一致，
+   原先 .qsec h3 单独一套 12.5px 字号，和卡片里的小标题对不上。 */
+.qsec-head { margin: var(--sp-6) 0 var(--sp-3); }
+.qsec > .section-title:first-child { margin-top: 0; }
+details.qsec > summary { margin-bottom: var(--sp-3); color: var(--text-soft); font-size: var(--fs-base); font-weight: 650; cursor: pointer; }
+details.qsec > summary::marker { color: var(--muted); }
+.qsec h3 .count { color: var(--muted); font: var(--fs-sm) var(--mono); font-weight: 400; }
+.rt-actions { display: flex; flex: 0 0 auto; align-items: center; gap: var(--sp-2); }
+/* 运行时的手动增删行：下拉选类型 + 按钮触发，和宝箱页的操作方式保持一致。 */
+.runtime-add { display: flex; align-items: center; gap: var(--sp-3); flex-wrap: wrap; margin: 0 0 var(--sp-4); }
+.runtime-add > .muted { font-size: var(--fs-sm); }
+.runtime-add .rt-select {
+  height: 28px;
+  padding: 0 var(--sp-3);
+  border: 1px solid var(--line-strong);
+  border-radius: 7px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: var(--fs-sm);
+}
+.task-list { display: grid; gap: var(--sp-2); }
+.task {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-5);
+  padding: var(--sp-3) var(--sp-5);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--card);
+}
+.task-title { flex: 1; min-width: 0; font-size: var(--fs-base); font-weight: 560; }
+.task-tags { display: flex; flex: 0 0 auto; align-items: center; gap: 5px; flex-wrap: wrap; justify-content: flex-end; }
+.task-tag { padding: 1px 7px; border: 1px solid var(--line); border-radius: var(--r-pill); color: var(--muted); font-size: var(--fs-sm); white-space: nowrap; }
+.task-tag.t0 { border-color: color-mix(in srgb, var(--r1) 40%, transparent); color: var(--r1); }
+.task-tag.t2 { border-color: color-mix(in srgb, var(--r2) 40%, transparent); color: var(--r2); }
+.task-tag.t3 { border-color: color-mix(in srgb, var(--r3) 40%, transparent); color: var(--r3); }
+.task-tag.warn { border-color: color-mix(in srgb, var(--warn) 40%, transparent); color: var(--warn); }
+.rt-row { display: flex; align-items: baseline; gap: var(--sp-4); padding: var(--sp-2) var(--sp-4); border-bottom: 1px dashed var(--line); font-size: var(--fs-base); }
+.rt-row:last-child { border-bottom: 0; }
+.rt-row .rt-title { flex: 1; min-width: 0; }
+.rt-row .rt-detail { color: var(--muted); font-size: var(--fs-sm); }
+.rt-row .rt-time { color: var(--text-soft); font: var(--fs-sm) var(--mono); white-space: nowrap; }
+.rt-row .rt-state { min-width: 48px; color: var(--muted); font-size: var(--fs-sm); text-align: right; }
+
+/* ---------- 尸群奖励表 ---------- */
+
+.reward-bar { display: flex; align-items: center; gap: var(--sp-4); flex-wrap: wrap; padding-bottom: var(--sp-5); }
+/* 六类任务共用一张表：固定布局 + 列宽上限，避免超宽屏把四档数值列拉散。 */
+.reward-tbl { table-layout: fixed; max-width: 1120px; }
+.reward-tbl th, .reward-tbl td { padding: var(--sp-2) var(--sp-4); }
+.reward-tbl .input {
+  width: 100%;
+  max-width: 104px;
+  height: 28px;
+  padding: 0 var(--sp-3);
+  text-align: right;
+  font-family: var(--mono);
+}
+.reward-group-row td { background: var(--card-soft); font-weight: 620; cursor: pointer; }
+.reward-group-row:hover td { background: var(--accent-soft); }
+.reward-group-row .chev { display: inline-block; width: 14px; color: var(--muted); transition: transform .12s; }
+.reward-group-row.collapsed .chev { transform: rotate(-90deg); }
+.reward-group-row .count { margin-left: var(--sp-3); color: var(--muted); font: var(--fs-sm) var(--mono); font-weight: 400; }
+.reward-group-row .usage { margin-left: var(--sp-4); color: var(--muted); font-size: var(--fs-sm); font-weight: 400; }
+.reward-group-row .tag { margin-left: var(--sp-3); }
+/* 列头第二行：内部档位键与 tier，改数据的人能直接对上 islands.json。 */
+.reward-tbl th small { display: block; color: var(--muted); font-size: var(--fs-xs); font-weight: 400; letter-spacing: 0; white-space: nowrap; }
+.reward-row td:first-child .badge { margin-left: var(--sp-3); }
+
+/* ---------- 尸群奖励：拖拽视图 ---------- */
+
+.reward-pool { margin: var(--sp-1) 0 var(--sp-6); }
+.pool-head { display: flex; align-items: center; gap: var(--sp-4); flex-wrap: wrap; margin-bottom: var(--sp-3); }
+.pool-head h3 { margin: 0; font-size: var(--fs-md); }
+.pool-search { width: 180px; height: 28px; font-size: var(--fs-sm); }
+.pool-items { display: flex; flex-wrap: wrap; gap: var(--sp-2); max-height: 190px; overflow: auto; padding: 2px; }
+.pool-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-1) var(--sp-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  cursor: grab;
+  user-select: none;
+}
+.pool-item:hover { border-color: var(--line-strong); }
+.pool-item.selected { border-color: var(--accent); background: var(--accent-soft); }
+.pool-item .pi-cat { color: var(--muted); font-size: var(--fs-xs); }
+.pool-group { margin-bottom: var(--sp-3); }
+.pool-group-title { margin: 2px 0 5px; color: var(--muted); font-size: var(--fs-xs); }
+.pool-group-title .count { margin-left: var(--sp-1); font: var(--fs-xs) var(--mono); }
+.pool-group-items { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.reward-targets { display: flex; flex-direction: column; gap: var(--sp-4); }
+.target-group-head { display: flex; align-items: center; gap: var(--sp-3); padding: 5px 0; cursor: pointer; }
+.target-group-head .chev { color: var(--muted); width: 12px; }
+.target-group-head .usage { margin-left: var(--sp-1); color: var(--muted); font-size: var(--fs-sm); }
+.target-tiers { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--sp-3); }
+.tier-card {
+  min-height: 64px;
+  padding: var(--sp-3);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--r-lg);
+  background: var(--card-soft);
+}
+.tier-card.dragover { border-color: var(--accent); background: var(--accent-soft); }
+.tier-card-head { display: flex; align-items: baseline; gap: var(--sp-2); margin-bottom: var(--sp-2); font-size: var(--fs-base); font-weight: 600; }
+.tier-card-head small { color: var(--muted); font-size: var(--fs-xs); font-weight: 400; }
+.tier-item { display: flex; align-items: center; gap: var(--sp-2); padding: 2px 0; }
+.tier-item .ti-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--fs-sm); }
+.tier-item .qty { width: 58px; }
+.tier-item .del { padding: 0 var(--sp-2); line-height: 18px; }
+.tier-empty { color: var(--muted); font-size: var(--fs-sm); }
+@media (max-width: 900px) {
+  .target-tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- 商店 ---------- */
+
+.shop-tbl { table-layout: fixed; max-width: 1120px; }
+/* 卡牌单价只有三列，限制宽度避免「稀有度」被拉满整行、价格挤到最右。 */
+.card-price-tbl { table-layout: fixed; max-width: 620px; }
+.shop-tbl td { padding: 5px var(--sp-4); vertical-align: middle; }
+.shop-tbl th { white-space: nowrap; }
+.shop-group td { background: var(--card-soft); font-weight: 600; cursor: pointer; }
+.shop-group td::before { content: "▾ "; opacity: .55; }
+.shop-group.collapsed td::before { content: "▸ "; }
+.shop-name { font-size: var(--fs-base); }
+.shop-sub { margin-top: 2px; color: var(--muted); font-size: var(--fs-sm); }
+.shop-price { font: var(--fs-base) var(--mono); white-space: nowrap; }
+.shop-price.muted { color: var(--muted); }
+/* 上架开关做成胶囊：三个独立状态仍是勾选，但不再铺一排原生 checkbox。 */
+.shop-flags { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
+.shop-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px var(--sp-4);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+}
+.shop-flag:hover { color: var(--text); }
+.shop-flag input { width: 12px; height: 12px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.shop-flag:has(input:checked) { color: var(--text); border-color: var(--accent); background: var(--accent-soft); }
+.shop-flag.dirty { border-color: var(--accent); }
+.shop-flag.off { border-style: dashed; cursor: default; }
+.shop-flag input:disabled { cursor: not-allowed; }
+.shop-flag:has(input:disabled) { opacity: .55; }
+.price-edit { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.price-edit .cell-input { width: 68px; }
+.price-edit .unit { color: var(--muted); font-size: var(--fs-sm); }
+
+/* ---------- 资源 ---------- */
+
+/* 字段卡片本身（.res-field）保留，尺寸交给 style.css 的统一控件规则。 */
+.res-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(196px, 1fr)); gap: var(--sp-5); }
+.res-field { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-5) 13px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card); }
+.res-field > span { color: var(--muted); font-size: var(--fs-base); }
+.res-field > input { height: var(--h-base); font: var(--fs-md) var(--mono); }
+.res-field > input:disabled { border-style: dashed; color: var(--muted); }
+.res-field > em { color: var(--muted); font: var(--fs-sm) var(--mono); font-style: normal; }
+
+/* ---------- 玩法参数 ---------- */
+
+.cfg-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-6); align-items: start; }
+.cfg-card { padding: 0; overflow: hidden; }
+.cfg-card .card-head { padding: 13px var(--sp-7); margin: 0; border-bottom: 1px solid var(--line); }
+.cfg-row { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--sp-6); padding: var(--sp-4) var(--sp-7); border-bottom: 1px solid var(--line); }
+.cfg-row:last-child { border-bottom: 0; }
+.cfg-row.dirty { background: color-mix(in srgb, var(--warn-soft) 70%, transparent); }
+.cfg-name { font-weight: 550; }
+.cfg-desc { display: block; margin-top: 3px; color: var(--muted); font-size: var(--fs-sm); line-height: var(--lh-base); overflow-wrap: anywhere; }
+.cfg-note { display: block; margin-top: 5px; color: var(--warn); font-size: var(--fs-sm); line-height: 1.5; overflow-wrap: anywhere; }
+.cfg-input { display: flex; flex: 0 0 auto; align-items: center; justify-content: flex-end; gap: var(--sp-2); min-width: 132px; }
+.cfg-input input[type="number"] { width: 92px; height: var(--h-ctl); border-radius: 7px; font: var(--fs-base) var(--mono); text-align: right; }
+.cfg-unit { width: 28px; color: var(--muted); font-size: var(--fs-sm); }
+.cfg-flag { padding: 1px var(--sp-2); border-radius: 5px; background: var(--accent-soft); color: var(--accent); font-size: var(--fs-xs); white-space: nowrap; }
+.cfg-flag.high { background: var(--err-soft); color: var(--err); }
+.cfg-flag.off { border: 1px solid var(--line); background: var(--card-soft); color: var(--muted); }
+
+/* ---------- 杂项 ---------- */
+
+.misc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--sp-6); align-items: start; }
+.misc-card { min-width: 0; }
+.misc-field { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-5); padding: 7px 0; border-bottom: 1px dashed var(--line); }
+.misc-field:last-child { border-bottom: 0; }
+.misc-field .k { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.misc-field .k b { font-size: var(--fs-base); font-weight: 550; }
+.misc-field .k span { color: var(--muted); font: var(--fs-xs) var(--mono); overflow-wrap: anywhere; }
+.misc-field .v { flex: 0 0 auto; color: var(--text-soft); font: var(--fs-base) var(--mono); }
+
+/* ---------- 平衡 ---------- */
+
+.bal-row { cursor: pointer; }
+.bal-row:hover td { background: var(--card-soft); }
+.bal-detail td { padding: var(--sp-5) var(--sp-6); background: var(--card-soft); }
+.bal-levels { display: flex; flex-wrap: wrap; gap: var(--sp-4) var(--sp-8); }
+.bal-levels label { display: inline-flex; align-items: center; gap: var(--sp-2); color: var(--muted); font-size: var(--fs-base); }
+.bal-levels .cell-input { width: 88px; }
+
+/* 平衡页的批量条：左侧稀有度/类型筛选控制表格显示，右侧「等级 + 金币」直接指定
+    把第几级设成多少。放在表格上方而不是塞进 toolbar：它只在改花费时才用。 */
+.bulk-bar { display: flex; align-items: center; gap: var(--sp-3); flex-wrap: wrap; padding: 0 0 var(--sp-4); }
+.bulk-bar .bulk-title { flex: 0 0 auto; color: var(--text-soft); font-size: var(--fs-base); font-weight: 620; }
+.bulk-bar .chip { height: var(--h-mini); font-size: var(--fs-sm); }
+.bulk-bar .bulk-field { display: inline-flex; align-items: center; gap: 5px; color: var(--muted); font-size: var(--fs-sm); }
+.bulk-bar .bulk-num { width: 72px; }
+.bulk-bar .card-sub { margin-left: auto; }
+
+/* 尸群奖励页的「批量修改」折叠区。
+   批量是跨任务类型的全局操作，而下面每张卡是按类型分的具体数据——两种粒度。
+   常驻展开会压过真正的奖励数据，所以默认收起，只占一行标题。 */
+.bulk-fold {
+  margin-bottom: var(--sp-5);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--card-soft);
+}
+.bulk-fold > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: 7px var(--sp-5);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+/* 去掉浏览器默认三角，换成与全站一致的 ▸/▾ 由 CSS 控制。 */
+.bulk-fold > summary::-webkit-details-marker { display: none; }
+.bulk-fold > summary::before {
+  content: "▸";
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+.bulk-fold[open] > summary::before { content: "▾"; }
+.bulk-fold > summary:hover { background: var(--accent-soft); border-radius: var(--r-lg); }
+.bulk-fold > summary b { font-size: var(--fs-md); }
+/* 展开后的主体补上与标题的间距，否则第一条 bulk-bar 会贴着标题。 */
+.bulk-fold .bulk-body { padding: var(--sp-5) var(--sp-5) 0; }
+
+/* 勾选列：批量调整的作用域，选中行整行着色，方便核对「会改哪些」。 */
+.bal-check-cell { width: 34px; padding-right: 0; }
+.bal-check { margin: 0; cursor: pointer; }
+.bal-row.selected td { background: color-mix(in srgb, var(--accent-soft) 55%, transparent); }
+
+/* ---------- 宝箱档位矩阵 ----------
+   一行一个箱子、一列一座岛，格子只放摘要（卡数、资源区间），编辑在下方详情面板。
+   13 列在窄屏必然横向滚动，首列固定住，否则滚到右边就不知道在看哪个箱子。 */
+
+.box-tbl { table-layout: fixed; min-width: 960px; }
+.box-tbl th, .box-tbl td { padding: var(--sp-1) 5px; }
+.box-tbl thead th { text-align: center; }
+.box-tbl .box-name {
+  width: 148px; text-align: left; white-space: normal;
+  position: sticky; left: 0; z-index: 2;
+  background: var(--card); border-right: 1px solid var(--line);
+}
+/* .tbl th 默认 top:0 是给表头用的；行头跟着吸顶会盖住滚动中的行。 */
+.box-tbl tbody th.box-name { top: auto; }
+/* 表头与首列的交叉角要压住两者，否则横向滚动时会被首列遮住。 */
+.box-tbl thead th.box-name { z-index: 3; background: var(--card-soft); }
+.box-tbl .box-col { width: 62px; }
+.box-title { display: block; font-size: var(--fs-base); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.box-meta { display: block; margin-top: 1px; color: var(--muted); font: var(--fs-xs) var(--mono); white-space: nowrap; }
+
+.box-cell { cursor: pointer; text-align: center; line-height: var(--lh-tight); vertical-align: top; }
+.box-cell:hover { background: var(--card-soft); }
+.box-cell.open { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 4px; }
+.bc-line { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bc-cards { font-weight: 620; }
+.bc-line + .bc-line { color: var(--muted); font-size: var(--fs-xs); }
+.box-cell-empty { color: var(--muted); cursor: default; }
+.box-cell.single { text-align: left; padding-left: var(--sp-4); }
+.box-cell.single .bc-line { display: inline-block; margin-right: var(--sp-5); }
+
+.box-group-row th {
+  padding: 5px var(--sp-3); background: var(--card-soft); color: var(--text-soft);
+  font-size: var(--fs-sm); font-weight: 550; cursor: pointer; user-select: none;
+}
+
+.box-detail { margin-top: var(--sp-5); padding: var(--sp-5) var(--sp-6); border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card-soft); }
+.box-detail-head { display: flex; align-items: baseline; gap: var(--sp-4); margin-bottom: var(--sp-4); }
+.box-detail-head h3 { margin: 0; font-size: var(--fs-md); font-weight: 620; }
+.box-detail-grid { display: flex; flex-wrap: wrap; gap: var(--sp-4) 18px; }
+.box-field { display: inline-flex; align-items: center; gap: var(--sp-2); color: var(--muted); font-size: var(--fs-base); }
+.box-field .cell-input { width: 82px; }
+.box-detail-sec { margin-top: var(--sp-4); padding-top: var(--sp-3); border-top: 1px dashed var(--line); }
+/* 详情里的四级标题沿用 .section-title 的字号，只去掉左侧色条。 */
+.box-detail-sec h4 { margin: 0 0 var(--sp-2); color: var(--text-soft); font-size: var(--fs-sm); font-weight: 620; }
+.box-detail-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-4) 18px; padding: 3px 0; }
+.box-detail-row .bd-name { min-width: 56px; color: var(--text-soft); font-size: var(--fs-base); font-weight: 550; }
+
+/* ---------- 旧类名兼容 ----------
+   页面模块在迁移期可能还留着旧结构名；保留最小定义，避免样式整块丢失。
+   新页面优先用上面那套，这些只做兜底。 */
+
+.cfgbar { display: flex; align-items: center; gap: var(--sp-4); flex-wrap: wrap; padding-bottom: var(--sp-6); }
+.cfg-state { color: var(--muted); font-size: var(--fs-base); }
+.form-actions { grid-column: 1 / -1; display: flex; gap: var(--sp-3); }
+.kpi-note { margin: var(--sp-4) 0 var(--sp-6); color: var(--muted); font-size: var(--fs-base); }
+.kpi-island { color: var(--text-soft); font-weight: 600; }
+.tabs { display: flex; gap: var(--sp-1); overflow: auto; }
+.tab {
+  height: var(--h-ctl);
+  padding: 0 11px;
+  border: 1px solid transparent;
+  border-radius: var(--r-md);
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: var(--fs-base);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.tab.active { border-color: var(--accent-line); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.divider { width: 1px; height: 12px; background: var(--line-strong); }
+
+/* ---------- 等宽数据块 ----------
+   调试页用它显示 JSON 快照。与抽屉无关，是通用的代码块外观。 */
+
+.code-pre {
+  max-height: 230px;
+  margin: 0;
+  padding: var(--sp-4) var(--sp-5);
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card);
+  color: var(--text-soft);
+  font: var(--fs-sm)/1.6 var(--mono);
+}
+
+/* ---------- 调试页 ---------- */
+
+.debug-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-6); }
+.debug-wide { grid-column: 1 / -1; }
+.probe-list { display: flex; flex-direction: column; gap: var(--sp-1); }
+.probe-row { display: flex; align-items: center; gap: var(--sp-4); padding: 5px var(--sp-3); border-radius: var(--r-sm); font-size: var(--fs-base); }
+.probe-row:hover { background: var(--card-soft); }
+.probe-row .ok { flex: 0 0 42px; color: var(--ok); font-weight: 600; }
+.probe-row .ok.bad { color: var(--err); }
+.probe-row .name { flex: 0 0 96px; }
+.probe-row .path { flex: 1; min-width: 0; color: var(--muted); }
+.probe-row .ms { flex: 0 0 56px; color: var(--text-soft); text-align: right; }
+.build-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--sp-4); }
+.build-item { padding: var(--sp-4) var(--sp-5); border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card-soft); }
+.build-item span { display: block; color: var(--muted); font-size: var(--fs-sm); }
+.build-item strong { display: block; margin-top: 3px; font: 600 var(--fs-base)/1.4 var(--mono); overflow-wrap: anywhere; }
+.asset-row { display: flex; align-items: center; gap: var(--sp-4); padding: 5px var(--sp-3); border-bottom: 1px dashed var(--line); font-size: var(--fs-base); }
+.asset-row:last-child { border-bottom: 0; }
+.asset-row .file { flex: 1; min-width: 0; }
+.asset-row .size { flex: 0 0 70px; color: var(--muted); text-align: right; }
+.asset-row .sha { flex: 0 0 110px; color: var(--muted); text-align: right; }
+
+/* 箱子页的工人槽位。槽位卡沿用 .item-card 的配色与圆角，排成网格让「几个位置、
+   各在开什么」一眼可数；空槽用虚线边框区分，不靠颜色单独表达状态。 */
+.slot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(236px, 1fr)); gap: var(--sp-4); }
+.slot-card {
+  display: flex; flex-direction: column; gap: var(--sp-2);
+  padding: var(--sp-5) 13px; border: 1px solid var(--line); border-radius: var(--r-lg);
+  background: var(--card);
+}
+.slot-card.empty { border-style: dashed; background: var(--card-soft); }
+/* 空槽位现在就是添加入口：整格可点，悬停给出「能在这里放箱子」的反馈。
+   它不再是纯展示的空位，所以光标与高亮都要跟着变，否则用户不会想到去点它。 */
+.slot-card.slot-addable { cursor: pointer; }
+.slot-card.slot-addable:hover {
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+}
+.slot-card.slot-addable:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+/* 删除是破坏性操作：用错误色描边，与「开始开箱」这类普通动作区分开。
+   只描边不填充，避免四个格子里一片红抢走注意力。 */
+.btn.mini.danger { color: var(--err); border-color: color-mix(in srgb, var(--err) 45%, var(--line)); }
+.btn.mini.danger:hover { background: var(--err-soft); }
+.slot-card.ready { border-color: color-mix(in srgb, var(--ok) 55%, var(--line)); }
+.slot-card.opening { border-color: color-mix(in srgb, var(--warn) 45%, var(--line)); }
+/* 「待开箱」用中性标签：.tag.ok/.warn/.bad 都是状态色，这一格只是还没开始。 */
+.tag.idle { background: var(--line); color: var(--muted); }
+.slot-claim { align-self: center; color: var(--ok); font-size: var(--fs-sm); }
+/* 「显示未接入」勾选项放在 .vform 之外：.vform label 是纵向 flex，
+    会把 .check 的文字和计数拆成一行一个字。 */
+.box-add-extra { margin-top: var(--sp-4); }
+.slot-head { display: flex; align-items: center; gap: 7px; min-width: 0; }
+.slot-no { flex: 0 0 auto; color: var(--muted); font: var(--fs-xs) var(--mono); }
+.slot-id {
+  flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  color: var(--muted); font: var(--fs-xs) var(--mono); text-align: right;
+}
+.slot-name { font-size: var(--fs-base); font-weight: 620; line-height: var(--lh-tight); overflow-wrap: anywhere; }
+.slot-meta { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; color: var(--muted); font-size: var(--fs-sm); }
+.slot-meta .cell-input { width: 54px; }
+.slot-left { color: var(--text-soft); font: 600 var(--fs-md) var(--mono); }
+.slot-left.ready { color: var(--ok); }
+.slot-actions { display: flex; gap: var(--sp-2); margin-top: auto; padding-top: var(--sp-1); }
+
+/* 待放入栏位的箱子：一行一个，动作靠右，与表格页的操作列对齐。 */
+.queue-row { display: flex; align-items: center; gap: var(--sp-4); padding: var(--sp-2) 2px; border-bottom: 1px dashed var(--line); font-size: var(--fs-base); }
+.queue-row:last-child { border-bottom: 0; }
+.queue-row .q-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.queue-row .q-meta { flex: 0 0 auto; color: var(--muted); font-size: var(--fs-sm); }
+
+/* ---------- 箱子来源归类看板 ---------- */
+.classify-board { margin-top: 2px; }
+.classify-cols { display: flex; gap: var(--sp-4); align-items: flex-start; overflow-x: auto; padding: 2px 2px var(--sp-2); }
+.classify-col { flex: 0 0 220px; padding: var(--sp-3); border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--card-soft); }
+.classify-col.is-hidden { border-style: dashed; }
+.classify-col.dragover { border-color: var(--accent); background: var(--accent-soft); }
+.classify-col-head { display: flex; align-items: center; gap: var(--sp-2); margin-bottom: var(--sp-3); font-size: var(--fs-base); }
+.classify-col-head .count { color: var(--muted); font: var(--fs-xs) var(--mono); }
+.classify-col-head .cls-builtin,
+.classify-col-head .cls-hidden { padding: 0 var(--sp-2); border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: var(--fs-xs); }
+.classify-items { display: flex; flex-direction: column; gap: var(--sp-2); }
+.classify-card { position: relative; padding: var(--sp-2) var(--sp-3); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--card); font-size: var(--fs-sm); cursor: grab; user-select: none; }
+.classify-card:hover { border-color: var(--line-strong); }
+.classify-card.selected { border-color: var(--accent); background: var(--accent-soft); }
+.classify-card .cc-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-right: 18px; }
+.classify-card .cc-sub { margin-top: 2px; color: var(--muted); font-size: var(--fs-xs); }
+.classify-card .btn.mini { position: absolute; top: var(--sp-1); right: var(--sp-1); padding: 0 5px; line-height: 18px; }
+.classify-add { flex: 0 0 auto; padding-top: 2px; }
+
+.classify-tools { display: flex; align-items: center; gap: var(--sp-3); margin-bottom: var(--sp-3); flex-wrap: wrap; }
+.classify-tools .input { width: 180px; height: 28px; font-size: var(--fs-sm); }
+.classify-col-head .btn.mini { padding: 0 var(--sp-1); line-height: 16px; font-size: var(--fs-xs); }
+
+.classify-col-head .cat-dot { display: inline-block; width: 8px; height: 8px; margin-right: 5px; border-radius: 50%; vertical-align: middle; }
+
+.classify-col-head .cat-dot-btn { border: 1px solid var(--line-strong); padding: 0; cursor: pointer; }
+.classify-col-head .cat-dot-btn:hover { border-color: var(--accent); }
+.color-palette { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+.color-swatch { width: 28px; height: 28px; padding: 0; border: 2px solid transparent; border-radius: 50%; cursor: pointer; }
+.color-swatch:hover { border-color: var(--line-strong); }
+.color-swatch.active { border-color: var(--accent); }
+
+/* 列头两行：第一行标签/计数/徽标，第二行排序·改名·删除，长分类名不折行。 */
+.classify-col-head { flex-direction: column; align-items: stretch; gap: var(--sp-1); }
+.cls-head-main { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.cls-head-main .cls-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cls-actions { display: flex; gap: 3px; }
+
+.cls-head-main .cls-name-input { width: 100%; height: 22px; font-size: var(--fs-base); }
+
+/* 手提箱来源分类标签：宝箱页槽位/历史、银行物品卡、平衡页箱子表共用。 */
+.box-src { display: inline-flex; align-items: center; gap: var(--sp-1); margin-left: var(--sp-2); color: var(--muted); font-size: var(--fs-xs); }
+.box-src-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; }
+
+.classify-col-head .btn.mini.active { color: var(--accent); border-color: var(--accent-line); background: var(--accent-soft); }
+
+/* ---------- 表格滚动区 ----------
+   .table-wrap 自身是滚动容器，.tbl th 的 sticky 只在最近的可滚动祖先里生效。
+   早先页面写过 sticky-head 这个类名，但样式表里从来没有定义，粘性表头
+   一直靠 .tbl th{position:sticky} 撑着；这里补上真正需要的两条：
+   表头层叠优先级，以及纵向滚动时的最大高度。 */
+.sticky-head { max-height: 70vh; }
+.sticky-head > .tbl > thead > tr > th { z-index: 3; }
+
+/* 平衡页的箱子矩阵首列是行头，滚动时压住普通表头。 */
+.box-wrap { max-height: 74vh; }
+
+/* ---------- 动态色点 ----------
+   分类配色由用户自选，值只能运行时注入。写成 CSS 自定义属性而不是直接
+   style="background:…"，色点的形状、尺寸仍由样式表说了算。
+   选择器按类名匹配：元素上只有 --dot-color 这个变量，没有 data 属性可挂。 */
+
+.cat-dot,
+.color-swatch,
+.box-src-dot { background: var(--dot-color, var(--muted)); }
+
+/* ---------- 响应式 ---------- */
+
+@media (max-width: 1120px) {
+  .overview-grid { grid-template-columns: 1fr; }
+  .cfg-groups { grid-template-columns: 1fr; }
+  .split { grid-template-columns: 230px minmax(0, 1fr); }
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* 物品库的窄窗口退化：只换 --item-* 这几个变量，表头、数据行、分组标题
+   三处同时跟着缩，不会有一处漏改导致错列。
+   第一档：视口 ≤980px 时内容区约 730px，四个定宽列各减 8px，列间距 10→6，
+   名称列仍拿到 345px（实测 980px 下首列 345px），中文名不会截断成「…」。 */
+@media (max-width: 980px) {
+  .item-grid {
+    --item-cols: minmax(0, 1fr) 76px 76px 88px 96px;
+    --item-gap: var(--sp-2);
+  }
+}
+
+/* 第二档（视口 ≤760px，侧栏已收成图标条）：数字列压到仍能放下数字与行尾按钮的
+   宽度，左右留白收到 8px/6px。这一档名称列实测 209px（640px 视口），
+   且整行不换行——换成两行会把「哪几个数字属于哪一行」拆开，扫表时更容易看串行。 */
+@media (max-width: 760px) {
+  .item-grid {
+    --item-cols: minmax(0, 1fr) 68px 68px 76px 84px;
+    --item-gap: var(--sp-1);
+    --item-pad-l: var(--sp-3);
+    --item-pad-r: var(--sp-2);
+  }
+  /* 行尾两个按钮在窄窗口里叠成一列，否则 84px 的列会被按钮撑破。 */
+  .item-actions { flex-direction: column; align-items: flex-end; gap: 2px; }
+}
+
+@media (max-width: 760px) {
+  .page.page-fill.active { height: auto; }
+  .split { grid-template-columns: 1fr; grid-template-rows: 220px minmax(0, 1fr); }
+  .debug-grid { grid-template-columns: 1fr; }
+  .kpis { grid-template-columns: 1fr 1fr; }
+  .quick-list { grid-template-columns: 1fr; }
+}
+
+/* ---------- 按岛页面：左侧栏选岛 + 主区一岛一屏 ----------
+
+   「配置表 · 岛屿」和「玩家存档 · 岛屿」共用这套骨架（.island-layout）。
+   两页长得一样是刻意的：同一座岛在两个页面里的位置一致，才不会把「改规则」
+   和「改这一局的进度」两件事搅在一起。 */
+.island-layout {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: var(--sp-6);
+  align-items: start;
+}
+
+.island-rail-wrap {
+  position: sticky;
+  top: var(--sp-4);
+}
+
+.island-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: calc(100vh - 190px);
+  overflow-y: auto;
+  padding: var(--sp-3);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+}
+
+.island-rail-head {
+  padding: 0 var(--sp-2) var(--sp-2);
+  color: var(--muted);
+  font-size: var(--fs-xs);
+  letter-spacing: .04em;
+}
+
+.island-rail-item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  width: 100%;
+  padding: var(--sp-2) var(--sp-3);
+  border: 0;
+  border-radius: var(--r-md);
+  background: transparent;
+  color: var(--text-soft);
+  font: inherit;
+  font-size: var(--fs-base);
+  text-align: left;
+  cursor: pointer;
+}
+
+.island-rail-item:hover { background: var(--card-soft); }
+
+.island-rail-item.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.island-rail-item .island-rail-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.island-rail-item .tag { flex: 0 0 auto; }
+
+.island-main { min-width: 0; }
+
+.island-card { padding: 0; overflow: hidden; }
+
+.island-main-head {
+  padding: var(--sp-5) var(--sp-6);
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.island-main-head h2 { margin: 0; }
+
+.island-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  padding: var(--sp-5) var(--sp-6) var(--sp-6);
+}
+
+/* ---------- 可折叠栏位 ----------
+
+   方案要求「可以收起下方的栏位（记忆）」。栏位标题行整行可点（role=button），
+   折叠状态由 components.folds 存 localStorage，跨刷新与跨页生效。
+   默认展开：收起是用户主动做的事，不该让新用户以为页面没内容。 */
+.fold-sec {
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--card);
+}
+
+.fold-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-2) var(--sp-4);
+  padding: var(--sp-4) var(--sp-5);
+  cursor: pointer;
+  user-select: none;
+}
+
+.fold-head:hover { background: var(--card-soft); }
+
+.fold-head:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+.fold-head h2 {
+  margin: 0;
+  font-size: var(--fs-md);
+  font-weight: 620;
+}
+
+.fold-caret {
+  flex: 0 0 auto;
+  width: 12px;
+  color: var(--muted);
+  font-size: var(--fs-xs);
+}
+
+.fold-body {
+  padding: 0 var(--sp-5) var(--sp-5);
+}
+
+/* 收起时只留标题行：display:none 而不是 height:0，避免内部表格撑出滚动条。 */
+.fold-sec:not(.open) .fold-body { display: none; }
+
+/* ---------- 岛屿参数字段 ---------- */
+.island-field-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-5) var(--sp-8);
+  padding: var(--sp-2) 0 var(--sp-3);
+}
+
+.island-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-1);
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+.island-field .cell-input { width: 120px; }
+
+/* ---------- 阶段奖励 ---------- */
+.stage-block + .stage-block { margin-top: var(--sp-5); }
+
+.stage-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sp-3);
+  padding: var(--sp-2) 0;
+}
+
+.stage-head b { font-size: var(--fs-base); }
+
+/* ---------- 岛屿统计块 ---------- */
+.island-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--sp-4);
+  padding: var(--sp-2) 0 var(--sp-3);
+}
+
+.island-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card-soft);
+}
+
+.island-stat-label {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+.island-stat-value {
+  color: var(--text);
+  font: 600 var(--fs-lg)/1.2 var(--mono);
+}
+
+.island-stat-unit {
+  margin-left: var(--sp-1);
+  color: var(--muted);
+  font: 400 var(--fs-sm) var(--font);
+}
+
+.island-stat-input { width: 92px; margin-top: 2px; }
+
+/* 阶段切换条：一行段按钮，与任务面板里的写法保持一致。 */
+.stage-switch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) 0 var(--sp-4);
+}
+
+.stage-switch .card-sub { margin-right: var(--sp-2); }
+
+/* 窄屏：侧栏收到内容上方，不让它挤掉主区的表格。 */
+@media (max-width: 900px) {
+  .island-layout { grid-template-columns: 1fr; }
+  .island-rail-wrap { position: static; }
+  .island-rail {
+    flex-direction: row;
+    flex-wrap: wrap;
+    max-height: none;
+  }
+  .island-rail-head { width: 100%; }
+  .island-rail-item { width: auto; }
+}
+
+/* 岛屿统计卡里的数字输入框：它是这张卡的「值」，所以按值的字号与行高收，
+   不再用一个 30px 高的控件把卡片撑高一倍。 */
+.island-stat-value .cell-input.island-stat-input,
+.island-stat .island-stat-input {
+  width: 92px;
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px dashed var(--line-strong);
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  font: 600 var(--fs-lg)/1.2 var(--mono);
+}
+
+.island-stat .island-stat-input:focus {
+  border-bottom-color: var(--accent);
+  outline: none;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* 阶段这类纯文本值不参与等宽数字排版，字号也降一档——它不是量值。 */
+.island-stat-value.island-stat-text {
+  font: 600 var(--fs-md)/1.25 var(--font);
+  white-space: nowrap;
+}
+/* 收集品两类页面（配置表 / 玩家存档）共用：名称与类别分两行，
+   否则「破冰船武器 · 普通」会挤成一行，扫表时分不清哪段是名字。 */
+.coll-name { min-width: 0; }
+.coll-name-title {
+  display: block;
+  font-size: var(--fs-base);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.coll-name-sub { display: block; margin-top: 1px; }
+
+/* 这两张表没有可编辑的名称列，给名称列一个稳定的宽度上限：
+   数字列贴着右缘对齐后，连续几十行可以直接横着比金币与卡数。 */
+.tbl td.coll-name { max-width: 320px; }
+
+/* 数字列里的输入框与表头共用一条右缘：表头 .num 是右对齐，
+   单元格若仍按左对齐排版，数字会比表头往右偏一个输入框宽度。 */
+.tbl.edit-tbl td.num .cell-input { text-align: right; }
+
+/* 「—」占位要与输入框里的数字对齐在同一条右缘上。
+   输入框是 border-box 的 84px 定宽块，贴右缘，数字在其内部右对齐并留 8px 内边距；
+   纯文本的「—」按 td 的右对齐只会贴到 td 内容区右缘，比数字靠右 8px
+   （实测：td 内边距 8px 时占位符右缘 1872，而数字字形右缘 1864）。
+   所以占位单元格只需要在 td 默认 8px 内边距之上再补 8px，两者即重合。
+   改动 .cell-input 的 padding 时这个值要跟着改。 */
+.tbl.edit-tbl td.num.dash {
+  padding-right: 16px;
+}
+/* ---------- 稀有度：色点 / 胶囊 / 行首色条 ----------
+
+   颜色一律引用 variables.css 的 --r0~--r3（通用/稀有/史诗/传说），
+   与游戏里的稀有度色条同源，不新增色值——两处色号一旦分叉，
+   玩家会以为面板上的「史诗」和游戏里的不是一回事。 */
+.rarity-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 5px;
+  border-radius: 50%;
+  background: var(--rarity-color, var(--muted));
+  vertical-align: middle;
+}
+
+/* 筛选栏里的稀有度行：与类型行同构，只是多一个左侧标签。 */
+.rarity-row .bulk-title { flex: 0 0 auto; color: var(--text-soft); font-size: var(--fs-base); font-weight: 620; }
+.rarity-chip.active { border-color: var(--rarity-color); }
+.rarity-chip.active .rarity-dot { box-shadow: 0 0 0 2px color-mix(in srgb, var(--rarity-color) 35%, transparent); }
+
+/* 表格副标题里的稀有度胶囊：文字色与描边都用稀有度色，浅底只是把它衬出来。 */
+.rarity-tag {
+  display: inline-block;
+  margin-right: var(--sp-2);
+  padding: 0 5px;
+  border: 1px solid var(--rarity-color, var(--line-strong));
+  border-radius: var(--r-pill);
+  color: var(--rarity-color, var(--muted));
+  font-size: var(--fs-xs);
+  line-height: 15px;
+  white-space: nowrap;
+}
+
+/* 稀有度只用副标题里的色胶囊表达，不再有行首色条：
+   同一种颜色在一行里出现两次（胶囊 + 3px 带）反而抢注意力，
+   而胶囊自带文字，比色带更适合「一眼确认这一行是哪档」。 */
+
+/* ---------- 配置表 · 岛屿的「宝箱参数」表 ----------
+
+   一张「箱子 × 稀有度」的窄表：四个 pct 格必须等宽且贴右对齐，
+   否则一列 0.0006 与一列 0.2 的长度差会把整张表撑得参差不齐。 */
+/* 列宽用弹性比例而不是固定 px：资源产出那一列的内容宽窄差得很大
+   （一行「金钱 2500 ~ 2500」vs 两行「金钱 + 金属」），固定宽度会让
+   它把右侧的「全部档位」按钮挤到压住数字。第一列给足宽度，箱子名不再截断。 */
+/* 列宽全用比例，整表不再溢出容器：混用 px 与百分比时，
+   表格一旦窄于 min-width 就会把右侧列挤出可视区（数字被裁掉、按钮压住资源）。
+   8 列的比例是按内容宽度定的：箱子名最宽，四个 pct 格等宽。 */
+.box-param-tbl { table-layout: fixed; width: 100%; min-width: 900px; }
+.box-param-tbl th, .box-param-tbl td {
+  padding: var(--sp-2) var(--sp-2);
+  vertical-align: middle;
+  overflow: hidden;
+}
+.box-param-tbl col.param-col-name { width: 17%; }
+.box-param-tbl col.param-col-num { width: 8%; }
+.box-param-tbl col.param-col-res { width: 24%; }
+.box-param-tbl col.param-col-act { width: 70px; }
+
+/* 这一表里的数字框一律缩到列宽内：.cell-input 默认 84px 是为银行页的长数字定的，
+   在 8.5% 宽的列里会撑破单元格、把数字推出可视区。 */
+.box-param-tbl .cell-input {
+  width: 100%;
+  max-width: 76px;
+  padding: 0 var(--sp-1);
+  font-size: var(--fs-sm);
+}
+.box-param-tbl .pct-cell .cell-input { max-width: 64px; }
+
+/* 箱子名两行显示完整名称：这一列是查表的入口，截断成「高级…」等于没有名字。
+   名称本身很长时允许折行，不再用 ellipsis。 */
+.box-param-tbl .coll-name-title { white-space: normal; overflow: visible; text-overflow: clip; line-height: var(--lh-tight); }
+.box-param-tbl .coll-name-sub { white-space: normal; }
+
+/* pct 格里的色点与输入框同一行：色点标明这是哪一档稀有度，不必再看表头对齐。 */
+.pct-cell { display: flex; align-items: center; justify-content: flex-end; gap: 2px; }
+
+/* 资源产出列：一个箱子里可能有多条资源（金币/钢材），各占一行。 */
+/* 资源区间必须一行内放下「名称 min ~ max」：
+   折行会把 min 和 max 拆到上下两行，对照着改时最容易改错一边。
+   所以这里不靠折行，而是把两个输入框压到 54px 并让整列拿到足够宽度。 */
+.box-res-list { display: flex; flex-direction: column; gap: 2px; }
+.box-res-line {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+}
+.box-res-name {
+  flex: 0 0 auto;
+  min-width: 34px;
+  color: var(--muted);
+  font-size: var(--fs-xs);
+}
+.box-res-line .muted { flex: 0 0 auto; }
+/* 资源两个输入框用 !important 压过上面的通用 .cell-input 宽度规则：
+   这一列是密排数字，多 10px 就会把 max 挤出可视区。 */
+.box-param-tbl .box-res-line .cell-input {
+  flex: 0 0 auto;
+  width: 54px;
+  max-width: 54px;
+  padding: 0 2px;
+  text-align: right;
+}
+/* ---------- 箱子奖励行（尸群奖励页） ---------- */
+.box-actions { margin-top: var(--sp-6); padding-top: var(--sp-5); border-top: 1px dashed var(--line); }
+.box-actions h3 { margin: 0 0 var(--sp-2); font-size: var(--fs-md); font-weight: 620; }
+.box-actions .hint { margin: 0 0 var(--sp-4); }
+.box-actions-list { display: flex; flex-direction: column; gap: var(--sp-2); }
+.box-action-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card-soft);
+}
+.box-action-name { flex: 1 1 auto; min-width: 0; font-size: var(--fs-base); font-weight: 550; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.box-level-select {
+  flex: 0 0 auto;
+  width: 132px;
+  height: var(--h-mini);
+  font-size: var(--fs-sm);
+}
+
+/* 从尸群奖励跳到爆率时临时高亮的那一行。用 outline 而不是背景色：
+   行内已有多个输入框，改背景会让数字对比度掉下去。 */
+.tbl tr.focus-row { outline: 2px solid var(--accent); outline-offset: -2px; }
+.tbl tr.focus-row td { background: color-mix(in srgb, var(--accent-soft) 60%, transparent); }
+/* ---------- ⑤ 尸群奖励（岛屿页内的栏位） ----------
+
+   四档横向并排，像四张并排的抽奖盒：同一任务类型下，简单/普通/困难/极难
+   并排才看得出难度递增，堆成上下四段反而要来回滚。 */
+.reward-kind-card {
+  padding: var(--sp-3) 0;
+  border-bottom: 1px dashed var(--line);
+}
+.reward-kind-card:last-child { border-bottom: 0; }
+
+.reward-kind-head { display: flex; align-items: baseline; gap: var(--sp-3); padding: var(--sp-2) 0; }
+.reward-kind-head b { font-size: var(--fs-base); }
+
+.reward-tier-cols {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--sp-3);
+}
+
+.reward-tier-col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: var(--sp-3);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card-soft);
+  min-width: 0;
+}
+
+.reward-tier-head { display: flex; flex-direction: column; gap: 1px; }
+.reward-tier-head b { font-size: var(--fs-base); }
+
+.reward-tier-list { display: flex; flex-direction: column; gap: var(--sp-1); }
+
+/* 一条奖励：名称 / 数量 / 概率 三段横向。名称吃掉剩余宽度并允许省略，
+   数字两段固定宽度右对齐——这样四列并排时数字能形成竖线。 */
+.reward-item-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-1);
+  padding: 2px 0;
+  min-width: 0;
+}
+.reward-item-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--fs-sm);
+}
+/* 本岛停用的箱子：名字划掉并变灰，右侧另有「本岛已停用」标签说明原因。 */
+.reward-item-name.reward-item-off { color: var(--muted); text-decoration: line-through; }
+
+.reward-qty-input { flex: 0 0 auto; width: 58px; }
+.reward-chance-field { display: inline-flex; align-items: center; gap: 1px; flex: 0 0 auto; }
+.reward-chance-input { width: 52px; }
+.reward-chance-field .muted { font-size: var(--fs-xs); }
+
+.reward-chance-sum { margin-top: var(--sp-1); }
+
+@media (max-width: 1100px) {
+  .reward-tier-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .reward-tier-cols { grid-template-columns: 1fr; }
+}
+
+/* ④ 宝箱参数末列的启用开关：复选框本身够小，容器只需居中。 */
+.param-enable { display: inline-flex; align-items: center; justify-content: center; }
+.param-enable input { margin: 0; cursor: pointer; }
+/* ---------- ④ 宝箱货架（可拖拽卡片） ----------
+
+   货架是「本岛启用的箱子」，卡片可拖到⑤的档位格。
+   卡片正面只放三个可比的数（卡数/爆率/资源），逐项编辑收进「编辑参数」，
+   否则 36 张卡片各带一堆输入框会把页面撑成一张没法浏览的表。 */
+.box-shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+  gap: var(--sp-3);
+  padding: var(--sp-2) 0 var(--sp-4);
+}
+
+.box-card {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--card);
+  cursor: grab;
+  transition: border-color .15s, box-shadow .15s;
+}
+.box-card:hover { border-color: var(--accent-line); box-shadow: var(--shadow-sm); }
+.box-card:active { cursor: grabbing; }
+
+.box-card-head { display: flex; align-items: center; gap: var(--sp-2); }
+.box-card-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--fs-base);
+}
+.box-card-remove {
+  flex: 0 0 auto;
+  padding: 0 6px;
+  line-height: 18px;
+  color: var(--muted);
+}
+.box-card-remove:hover { color: var(--err); border-color: var(--err); }
+
+.box-card-brief { display: flex; flex-direction: column; gap: 1px; margin-top: 2px; }
+.box-brief-item { display: flex; gap: var(--sp-2); font-size: var(--fs-xs); }
+.box-brief-label { flex: 0 0 30px; color: var(--muted); }
+.box-brief-value {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-soft);
+}
+
+.box-card-edit { align-self: flex-start; margin-top: var(--sp-2); }
+
+/* 展开后的逐项编辑区：与卡片同宽，紧贴其下。 */
+.box-editor {
+  padding: var(--sp-3) var(--sp-4);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--r-md);
+  background: var(--accent-soft);
+}
+.box-editor-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-5);
+}
+.box-editor .box-field { display: inline-flex; align-items: center; gap: var(--sp-1); color: var(--muted); font-size: var(--fs-sm); }
+.box-editor .box-field .cell-input { width: 76px; }
+
+/* 「已停用」区：折叠起来，点开才能加回。 */
+.box-vault { margin-top: var(--sp-3); }
+.box-vault summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  padding: var(--sp-2) 0;
+}
+.box-vault-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+  gap: var(--sp-2);
+  padding: var(--sp-2) 0;
+}
+.box-vault-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-3);
+  border: 1px dashed var(--line);
+  border-radius: var(--r-md);
+  background: var(--card-soft);
+}
+.box-vault-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+
+/* ⑤ 档位格的拖放高亮：与分类看板的 dragover 同一套视觉。 */
+.reward-tier-col.dragover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* ⑤ 行尾的移除按钮：小、灰，悬停变红。 */
+.reward-item-remove {
+  flex: 0 0 auto;
+  padding: 0 5px;
+  line-height: 17px;
+  color: var(--muted);
+}
+.reward-item-remove:hover:not(:disabled) { color: var(--err); border-color: var(--err); }
+/* ---------- ④ 按宝箱分类分组 ----------
+
+   分类块：一个分类一段，块标题带色点与计数（与「宝箱分类」页的列头同一套语义）。
+   卡片网格留在块内，所以 .box-shelf 仍是网格容器，外层换成 .box-shelf-root。 */
+.box-shelf-root { display: flex; flex-direction: column; gap: var(--sp-5); padding: var(--sp-2) 0 var(--sp-4); }
+
+.box-cat-block { display: flex; flex-direction: column; gap: var(--sp-2); }
+
+.box-cat-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--fs-base);
+}
+.box-cat-head .cat-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dot-color, var(--muted));
+}
+.box-cat-head .count { color: var(--muted); font: var(--fs-xs) var(--mono); }
+
+/* 卡片副标题里的分类徽标（boxSources.badge 的输出）：与宝箱页/银行页同一样式，
+   这里只补一个右边距，避免与后面的档位文字粘在一起。 */
+.box-card .box-src { margin-right: var(--sp-2); }
+/* ④ 里「默认隐藏」分类的箱子：折叠区，与宝箱页的「显示隐藏分类」同义。 */
+.box-hidden-cat { margin-top: var(--sp-3); }
+.box-hidden-cat summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  padding: var(--sp-2) 0;
+}
+.box-hidden-cat .box-shelf { padding-top: var(--sp-2); }
+/* ---------- 宝箱分类看板：列拖拽把手与排序落点提示 ----------
+
+   把手单独一格（⋮⋮）而不是整列头都可拖：列头里有改名输入、色点、隐藏/删除，
+   再让整块可拖会把「点按钮」误判成「拖列」。 */
+.cls-grip {
+  flex: 0 0 auto;
+  padding: 0 2px;
+  color: var(--muted);
+  font-size: var(--fs-xs);
+  letter-spacing: -2px;
+  cursor: grab;
+  user-select: none;
+}
+.cls-grip:hover { color: var(--accent); }
+.cls-grip:active { cursor: grabbing; }
+
+/* 正在被拖动的列：整体降透明度，明确「这一列正在移动」。 */
+.classify-col.col-dragging { opacity: .45; }
+
+/* 同列内排序的插入指示：卡片上下各一道 2px 蓝线。 */
+.classify-card.cls-drop-before { box-shadow: inset 0 3px 0 var(--accent); }
+.classify-card.cls-drop-after { box-shadow: inset 0 -3px 0 var(--accent); }
+/* 「显示隐藏分类」区里的卡片：没有分类块包裹，按多列网格铺开。
+   与货架（块内单列、从左到右排分类）不同——这里是一堆同类箱子，横向铺更省高度。 */
+.box-plain-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+  gap: var(--sp-3);
+  padding: var(--sp-2) 0 var(--sp-4);
+}

@@ -1,0 +1,225 @@
+{
+  "configId": "32d076732bc8f2a4ea70fffb3bb9b936",
+  "currentLevel": 1,
+  "entityVersion": "«version»",
+  "eventHordes": [],
+  "friendInvites": [],
+  "hordes": [
+    {
+      "arrivalTime": "«time»",
+      "expiresAt": "«time»",
+      "hordeHealth": 100,
+      "hordeLevel": 3,
+      "hordeSeed": 11,
+      "locationId": "d416aa17-b8be-4187-bbb0-305a7d80b31d",
+      "missionConfigId": "dd11c0596a944704aaec1d80a2401db2",
+      "mutationGuids": [],
+      "mutationType": 2,
+      "objectId": "h-arrived",
+      "pathToPlayerCamp": [],
+      "playerCampLocationToAttack": "d416aa17-b8be-4187-bbb0-305a7d80b31d",
+      "rewards": [
+        {
+          "amount": 1,
+          "itemConfigId": "312e4b7c81f49b7458dfef84e9058b96",
+          "level": 0,
+          "numCards": 0
+        },
+        {
+          "amount": 3,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "level": 0,
+          "numCards": 0
+        }
+      ],
+      "sceneId": "5f665bd3504b4714cb68256fb6051a8e",
+      "speed": 1,
+      "xp": 10
+    },
+    {
+      "arrivalTime": "«time»",
+      "destinationLocationId": "54588bb4-f1d7-48bb-8e06-d32b7359c568",
+      "expiresAt": "«time»",
+      "hordeHealth": 100,
+      "hordeLevel": 1,
+      "hordeSeed": 12,
+      "locationId": "cb7a2e3b-891f-431b-8c5a-2439700b6f54",
+      "missionConfigId": "0b84f46c26ce2704b9644799f74658ca",
+      "mutationGuids": [],
+      "mutationType": 0,
+      "objectId": "h-moving",
+      "pathToPlayerCamp": [
+        "a1628036-07fa-480b-b3eb-e87eb1a432bf"
+      ],
+      "playerCampLocationToAttack": "a1628036-07fa-480b-b3eb-e87eb1a432bf",
+      "rewards": [],
+      "sceneId": "5f665bd3504b4714cb68256fb6051a8e",
+      "speed": 1,
+      "xp": 10
+    },
+    {
+      "arrivalTime": "«time»",
+      "expiresAt": "«time»",
+      "hordeHealth": 100,
+      "hordeLevel": 1,
+      "hordeSeed": 3001,
+      "locationId": "c8af772c-fba8-4f7a-bca8-706208fe8054",
+      "missionConfigId": "7c08195f632cf404daa1540e3ebc9107",
+      "mutationGuids": [],
+      "mutationType": 0,
+      "objectId": "side-i1",
+      "pathToPlayerCamp": [],
+      "rewards": [
+        {
+          "amount": 3,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "level": 0,
+          "numCards": 0
+        },
+        {
+          "amount": 70,
+          "itemConfigId": "0404921f06bb1ca46a90555443fcbb91",
+          "level": 0,
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "0ee335451f53f0e4ba0ee37085508547",
+          "level": 1,
+          "numCards": 0
+        }
+      ],
+      "sceneId": "897bfa7f65a464748aad9dce7b06dc5f",
+      "speed": 1,
+      "xp": 10
+    },
+    {
+      "arrivalTime": "«time»",
+      "expiresAt": "«time»",
+      "hordeHealth": 100,
+      "hordeLevel": 1,
+      "hordeSeed": 3002,
+      "locationId": "9f80c99a-56c1-459a-8acc-54ed0c7d3850",
+      "missionConfigId": "313c131bc058eb6499b2fc0cd4c995b0",
+      "mutationGuids": [],
+      "mutationType": 0,
+      "objectId": "side-i2",
+      "pathToPlayerCamp": [],
+      "rewards": [
+        {
+          "amount": 1,
+          "itemConfigId": "0404921f06bb1ca46a90555443fcbb91",
+          "level": 0,
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "0ee335451f53f0e4ba0ee37085508547",
+          "level": 1,
+          "numCards": 0
+        }
+      ],
+      "sceneId": "897bfa7f65a464748aad9dce7b06dc5f",
+      "speed": 1,
+      "xp": 10
+    }
+  ],
+  "islandEvents": [
+    {
+      "$type": "Fishlabs.MetaGame.HordeRelatedIslandEvent, Assembly-CSharp",
+      "hordeId": "h-arrived",
+      "hordeMutationType": 1,
+      "islandId": "island-32d076732bc8",
+      "locationId": "d416aa17-b8be-4187-bbb0-305a7d80b31d",
+      "objectId": "evt-h-arrived-raid",
+      "playerProfileId": "1001",
+      "timeStamp": "«time»",
+      "type": 10
+    },
+    {
+      "$type": "Fishlabs.MetaGame.HordeRelatedIslandEvent, Assembly-CSharp",
+      "hordeId": "h-moving",
+      "hordeMutationType": 0,
+      "islandId": "island-32d076732bc8",
+      "locationId": "cb7a2e3b-891f-431b-8c5a-2439700b6f54",
+      "objectId": "evt-h-moving-approach",
+      "playerProfileId": "2002",
+      "timeStamp": "«time»",
+      "type": 9
+    },
+    {
+      "$type": "Fishlabs.MetaGame.PlayerCampRaidEvent, Assembly-CSharp",
+      "hordeId": "h-arrived",
+      "hordeMutationType": 1,
+      "islandId": "island-32d076732bc8",
+      "locationId": "d416aa17-b8be-4187-bbb0-305a7d80b31d",
+      "objectId": "evt-raid-1",
+      "playerProfileId": "1001",
+      "raidResults": [
+        {
+          "amount": 1,
+          "configId": "312e4b7c81f49b7458dfef84e9058b96"
+        }
+      ],
+      "timeStamp": "«time»",
+      "type": 2
+    }
+  ],
+  "islandId": "island-32d076732bc8",
+  "kickVotes": [
+    {
+      "playerProfileId": "2002",
+      "validUntil": "«time»",
+      "voteState": "STARTED",
+      "votes": {}
+    }
+  ],
+  "locations": [
+    {
+      "configId": "d416aa17-b8be-4187-bbb0-305a7d80b31d"
+    },
+    {
+      "configId": "a1628036-07fa-480b-b3eb-e87eb1a432bf"
+    },
+    {
+      "configId": "932063ad-893d-44c4-9889-c3616145782f"
+    },
+    {
+      "configId": "cb7a2e3b-891f-431b-8c5a-2439700b6f54"
+    },
+    {
+      "configId": "700e9a6c-eb5d-47a7-914a-40b4da0c418b"
+    },
+    {
+      "configId": "1c64f35b-4bd4-45d8-b33f-3f1ddcb300c8"
+    },
+    {
+      "configId": "54588bb4-f1d7-48bb-8e06-d32b7359c568"
+    },
+    {
+      "configId": "5cc8cf57-5c37-4c3f-82da-9ecebc8410e5"
+    },
+    {
+      "configId": "c8af772c-fba8-4f7a-bca8-706208fe8054"
+    },
+    {
+      "configId": "9f80c99a-56c1-459a-8acc-54ed0c7d3850"
+    },
+    {
+      "configId": "079d6741-af39-4ac7-821b-5f032b5f86f5"
+    }
+  ],
+  "messagePings": [],
+  "playerCamps": [
+    {
+      "locationId": "d416aa17-b8be-4187-bbb0-305a7d80b31d",
+      "objectId": "camp-1001",
+      "playerProfileId": "1001"
+    },
+    {
+      "locationId": "a1628036-07fa-480b-b3eb-e87eb1a432bf",
+      "objectId": "camp-2002",
+      "playerProfileId": "2002"
+    }
+  ]
+}

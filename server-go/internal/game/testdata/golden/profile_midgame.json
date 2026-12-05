@@ -1,0 +1,161 @@
+{
+  "achievements": [],
+  "bonusBoxState": {
+    "lastOpened": "«time»",
+    "numTimesOpened": 0
+  },
+  "campItems": [],
+  "campLevel": 3,
+  "campLevelRewardsToCollect": [
+    "clr-1-0-tier",
+    "clr-1-1-tier"
+  ],
+  "counters": {
+    "countersAsList": [
+      {
+        "type": "ZOMBIES_KILLED",
+        "value": 0
+      }
+    ]
+  },
+  "entityVersion": "«version»",
+  "finishedIslands": [],
+  "friendRequests": [],
+  "friends": [
+    "2002",
+    "2003"
+  ],
+  "gachaBoxItems": [],
+  "heroConfigs": [
+    {
+      "consumableConfigIds": [],
+      "heroConfigId": "454951d645b56834d8c7996375c79126",
+      "weaponConfigId": "6dcb65933b60da648a8a57fb8c25f67c"
+    }
+  ],
+  "id": "1001",
+  "inventoryItems": [
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "051b073c8e8a6214fb34382e9271e37e",
+      "itemId": "051b073c8e8a6214fb34382e9271e37e",
+      "level": 1
+    },
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "454951d645b56834d8c7996375c79126",
+      "itemId": "454951d645b56834d8c7996375c79126",
+      "level": 1
+    },
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "6dcb65933b60da648a8a57fb8c25f67c",
+      "itemId": "6dcb65933b60da648a8a57fb8c25f67c",
+      "level": 1
+    },
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 1,
+      "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+      "itemId": "ce3da73cf3d46bc4e815ad27d048248a",
+      "level": 1
+    },
+    {
+      "amount": 1,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "955f65c2f40709148a3eeff4da18d7dc",
+      "itemId": "955f65c2f40709148a3eeff4da18d7dc",
+      "level": 1
+    },
+    {
+      "amount": 12,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "c245f78c0be83be43b34656f0a25b4a0",
+      "itemId": "c245f78c0be83be43b34656f0a25b4a0",
+      "level": 0
+    },
+    {
+      "amount": 300,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "544b05124b0e85a4a8101bca4c6bc21f",
+      "itemId": "544b05124b0e85a4a8101bca4c6bc21f",
+      "level": 0
+    },
+    {
+      "amount": 75,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "0404921f06bb1ca46a90555443fcbb91",
+      "itemId": "0404921f06bb1ca46a90555443fcbb91",
+      "level": 0
+    }
+  ],
+  "islandGoalProgress": 0.7142857142857143,
+  "islandStates": [
+    {
+      "islandConfigId": "32d076732bc8f2a4ea70fffb3bb9b936",
+      "islandLevel": 3,
+      "metalAmount": 300,
+      "playerPower": 100,
+      "survivorsAmount": 5,
+      "totalRescuedSurvivors": 5
+    },
+    {
+      "islandConfigId": "5dd065cdce6f9fa469755238ff44af37",
+      "islandLevel": 1,
+      "metalAmount": 0,
+      "playerPower": 100,
+      "survivorsAmount": 0,
+      "totalRescuedSurvivors": 0
+    },
+    {
+      "islandConfigId": "88c1a83888ff9044cb35e481ae014b37",
+      "islandLevel": 2,
+      "metalAmount": 50,
+      "playerPower": 100,
+      "survivorsAmount": 3,
+      "totalRescuedSurvivors": 3
+    }
+  ],
+  "name": "Mid",
+  "premiumUser": false,
+  "purchasedDailyShopItems": {},
+  "purchasedItems": {},
+  "selectedHero": "454951d645b56834d8c7996375c79126",
+  "targetedOffers": {
+    "activeTargetedOffers": [
+      "e9444919f0a60417bbcd331edd00b30c",
+      "fc0106f9bbbde7949b2d4e4352c4728d",
+      "e3f8c1710f5262f4f9309a2430566a41",
+      "7858387350eade44f8d894121a183b23",
+      "4873bd8fc79974b4ca43f65a36277109",
+      "210154cc494e4134cad736cc2b6a3d86"
+    ],
+    "timeLimitedOfferStartTimes": {
+      "210154cc494e4134cad736cc2b6a3d86": "«time»",
+      "4873bd8fc79974b4ca43f65a36277109": "«time»",
+      "7858387350eade44f8d894121a183b23": "«time»",
+      "e3f8c1710f5262f4f9309a2430566a41": "«time»",
+      "e9444919f0a60417bbcd331edd00b30c": "«time»",
+      "fc0106f9bbbde7949b2d4e4352c4728d": "«time»"
+    }
+  },
+  "worker": {
+    "workers": [
+      {
+        "activeOpeningJob": null,
+        "activeUpgradeJob": null
+      }
+    ]
+  }
+}

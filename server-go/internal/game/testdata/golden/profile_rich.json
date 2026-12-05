@@ -1,0 +1,249 @@
+{
+  "achievements": [],
+  "bonusBoxState": {
+    "lastOpened": "Tue, 14 Nov 2023 22:13:20 UTC",
+    "numTimesOpened": 0
+  },
+  "campItems": [
+    {
+      "boostLevel": 0,
+      "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+      "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+      "itemId": "camp-starter-22-40",
+      "level": 2,
+      "placement": {
+        "itemDirection": 270,
+        "positionX": 22,
+        "positionY": 40
+      },
+      "runningJob": null
+    },
+    {
+      "boostLevel": 0,
+      "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+      "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+      "itemId": "camp-starter-25-46",
+      "level": 2,
+      "placement": {
+        "itemDirection": 270,
+        "positionX": 25,
+        "positionY": 46
+      },
+      "runningJob": null
+    },
+    {
+      "boostLevel": 0,
+      "campLayoutId": "layout1",
+      "configId": "051b073c8e8a6214fb34382e9271e37e",
+      "itemId": "camp-item-1",
+      "level": 4,
+      "placement": {
+        "x": 1,
+        "y": 2
+      },
+      "runningJob": null
+    }
+  ],
+  "campLevel": 2,
+  "campLevelRewardsToCollect": [
+    "clr-0-0-tier"
+  ],
+  "counters": {
+    "countersAsList": [
+      {
+        "type": "ZOMBIES_KILLED",
+        "value": 9
+      }
+    ]
+  },
+  "entityVersion": "«version»",
+  "finishedIslands": [
+    {
+      "bestRating": 3,
+      "islandConfigId": "32d076732bc8f2a4ea70fffb3bb9b936",
+      "lastFinishedDate": "«time»",
+      "otherPlayer": [],
+      "rating": 3
+    },
+    {
+      "bestRating": 3,
+      "islandConfigId": "5dd065cdce6f9fa469755238ff44af37",
+      "lastFinishedDate": "«time»",
+      "otherPlayer": [],
+      "rating": 3
+    }
+  ],
+  "friendRequests": [],
+  "friends": [
+    "2002"
+  ],
+  "gachaBoxItems": [
+    {
+      "boostLevel": 0,
+      "configId": "ada0c85e89e59c34e807174089095248",
+      "itemId": "box-1",
+      "level": 1,
+      "openingTime": "«time»"
+    }
+  ],
+  "heroConfigs": [
+    {
+      "consumableConfigIds": [
+        "cf4b6de613e002f40bdaec5977e138da"
+      ],
+      "heroConfigId": "454951d645b56834d8c7996375c79126",
+      "weaponConfigId": "6dcb65933b60da648a8a57fb8c25f67c"
+    }
+  ],
+  "id": "1001",
+  "inventoryItems": [
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "454951d645b56834d8c7996375c79126",
+      "itemId": "454951d645b56834d8c7996375c79126",
+      "level": 1
+    },
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "6dcb65933b60da648a8a57fb8c25f67c",
+      "itemId": "6dcb65933b60da648a8a57fb8c25f67c",
+      "level": 1
+    },
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "c245f78c0be83be43b34656f0a25b4a0",
+      "itemId": "c245f78c0be83be43b34656f0a25b4a0",
+      "level": 0
+    },
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 1,
+      "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+      "itemId": "ce3da73cf3d46bc4e815ad27d048248a",
+      "level": 2
+    },
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 1,
+      "configId": "ed3d8846b1978f64b99b213cc66e606a",
+      "itemId": "ed3d8846b1978f64b99b213cc66e606a",
+      "level": 1
+    },
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 1,
+      "configId": "ef4d8e0e50f1b4447bec603c6928dcb1",
+      "itemId": "ef4d8e0e50f1b4447bec603c6928dcb1",
+      "level": 1
+    },
+    {
+      "amount": 0,
+      "boostLevel": 0,
+      "cardsAmount": 3,
+      "configId": "051b073c8e8a6214fb34382e9271e37e",
+      "itemId": "051b073c8e8a6214fb34382e9271e37e",
+      "level": 4
+    },
+    {
+      "amount": 1,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "955f65c2f40709148a3eeff4da18d7dc",
+      "itemId": "955f65c2f40709148a3eeff4da18d7dc",
+      "level": 1
+    },
+    {
+      "amount": 2,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "312e4b7c81f49b7458dfef84e9058b96",
+      "itemId": "312e4b7c81f49b7458dfef84e9058b96",
+      "level": 0
+    },
+    {
+      "amount": 2,
+      "boostLevel": 0,
+      "cardsAmount": 1,
+      "configId": "cf4b6de613e002f40bdaec5977e138da",
+      "itemId": "cf4b6de613e002f40bdaec5977e138da",
+      "level": 1
+    },
+    {
+      "amount": 40,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "544b05124b0e85a4a8101bca4c6bc21f",
+      "itemId": "544b05124b0e85a4a8101bca4c6bc21f",
+      "level": 0
+    },
+    {
+      "amount": 70,
+      "boostLevel": 0,
+      "cardsAmount": 0,
+      "configId": "0404921f06bb1ca46a90555443fcbb91",
+      "itemId": "0404921f06bb1ca46a90555443fcbb91",
+      "level": 0
+    }
+  ],
+  "islandGoalProgress": 0.6666666666666666,
+  "islandStates": [
+    {
+      "islandConfigId": "5dd065cdce6f9fa469755238ff44af37",
+      "islandLevel": 2,
+      "metalAmount": 3800,
+      "playerPower": 100,
+      "survivorsAmount": 2,
+      "totalRescuedSurvivors": 2
+    }
+  ],
+  "name": "Rich",
+  "premiumUser": false,
+  "purchasedDailyShopItems": {},
+  "purchasedItems": {
+    "bundle-guid": 2
+  },
+  "selectedHero": "454951d645b56834d8c7996375c79126",
+  "targetedOffers": {
+    "activeTargetedOffers": [
+      "e9444919f0a60417bbcd331edd00b30c",
+      "fc0106f9bbbde7949b2d4e4352c4728d",
+      "e3f8c1710f5262f4f9309a2430566a41",
+      "7858387350eade44f8d894121a183b23",
+      "4873bd8fc79974b4ca43f65a36277109",
+      "210154cc494e4134cad736cc2b6a3d86"
+    ],
+    "timeLimitedOfferStartTimes": {
+      "210154cc494e4134cad736cc2b6a3d86": "«time»",
+      "4873bd8fc79974b4ca43f65a36277109": "«time»",
+      "7858387350eade44f8d894121a183b23": "«time»",
+      "e3f8c1710f5262f4f9309a2430566a41": "«time»",
+      "e9444919f0a60417bbcd331edd00b30c": "«time»",
+      "fc0106f9bbbde7949b2d4e4352c4728d": "«time»"
+    }
+  },
+  "worker": {
+    "workers": [
+      {
+        "activeOpeningJob": "box-1",
+        "activeUpgradeJob": null
+      },
+      {
+        "activeOpeningJob": null,
+        "activeUpgradeJob": null
+      },
+      {
+        "activeOpeningJob": null,
+        "activeUpgradeJob": null
+      }
+    ]
+  }
+}

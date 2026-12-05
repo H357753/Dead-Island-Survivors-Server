@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DI7D 控制台</title>
+<!-- 顺序固定：variables 定义变量，style 是壳层与通用组件，pages 只放页面专用布局。 -->
+<link rel="stylesheet" href="/variables.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="logo">DI7D</span>
+      <span class="brand-text">
+        <strong>幸存者控制台</strong>
+        <span class="sub">Dead Island: Survivors</span>
+      </span>
+    </div>
+
+    <nav class="nav" id="nav" aria-label="页面导航"></nav>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <div class="crumb">
+        <span id="crumb-group" class="muted">系统</span>
+        <span class="crumb-sep">/</span>
+        <span id="crumb-sub" class="muted">运行</span>
+        <span class="crumb-sep">/</span>
+        <span id="crumb-page">概览</span>
+      </div>
+
+      <div class="engine-state" id="engine-state">
+        <span class="dot" id="dot"></span>
+        <span id="state-text">检测中</span>
+        <span class="dim mono" id="state-addr">:8080</span>
+        <span class="dim mono" id="state-pid">PID -</span>
+        <span class="dim mono" id="state-uptime">-</span>
+        <span class="dim" id="state-account"></span>
+        <span class="dirty-badge hide" id="dirty-badge" title="当前页有未保存改动">0 项未保存</span>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn" id="btn-start" type="button">启动</button>
+        <button class="btn" id="btn-stop" type="button">停止</button>
+        <button class="btn primary" id="btn-restart" type="button">重启</button>
+      </div>
+    </header>
+
+    <div class="banner hide" id="banner"></div>
+    <main class="pages" id="pages"></main>
+  </div>
+</div>
+
+<div id="overlay-root"></div>
+<div class="toast" id="toast"></div>
+
+<script src="/core.js"></script>
+<script src="/components.js"></script>
+<!-- 「同步到游戏」状态条：配置表侧凡是要进客户端资产的页面共用，必须排在它们前面。 -->
+<script src="/pages/gamedata-sync.js"></script>
+<!-- 「查看岛」只读浏览态：多个按岛页面共用，必须排在它们前面。 -->
+<script src="/pages/view-island.js"></script>
+<script src="/pages/overview.js"></script>
+<script src="/pages/logs.js"></script>
+<!-- 配置表：岛屿（一岛一页）/ 宝箱分类 / 商店 / 收集品。 -->
+<!-- ⑤ 尸群奖励：岛屿页里的一个栏位（独立模块，取数与渲染都由它自己管）。 -->
+<script src="/pages/island-rewards.js"></script>
+<script src="/pages/island-config.js"></script>
+<script src="/pages/box-sources.js"></script>
+<script src="/pages/shop.js"></script>
+<script src="/pages/collectibles-config.js"></script>
+<!-- 玩家存档：这一局的进度与库存。 -->
+<script src="/pages/island-progress.js"></script>
+<script src="/pages/collectibles-saves.js"></script>
+<script src="/pages/boxes.js"></script>
+<script src="/pages/achievements.js"></script>
+<!-- 方案外仍保留、但默认不进导航的旧页面：靠深链与 HASH_ALIASES 直达。 -->
+<script src="/pages/bank.js"></script>
+<script src="/pages/resource-overview.js"></script>
+<script src="/pages/camps.js"></script>
+<script src="/pages/misc.js"></script>
+<script src="/pages/config.js"></script>
+<script src="/pages/island-quests.js"></script>
+<script src="/pages/upgrade-costs.js"></script>
+<script src="/pages/saves.js"></script>
+<script src="/pages/debug.js"></script>
+<script src="/main.js"></script>
+</body>
+</html>

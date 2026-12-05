@@ -1,0 +1,18 @@
+ManifestFileVersion: 0
+CRC: 3340541161
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ed954f9044ec64e94f0900372c803f81
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: e9b0e5e10388a947367ecce2c3b37e38
+HashAppended: 0
+ClassTypes:
+- Class: 114
+  Script: {fileID: 11500000, guid: 843be3d141ffadf4c96623e19b7b99af, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+Assets:
+- Assets/gamedesign_assetfiletable.asset
+Dependencies: []

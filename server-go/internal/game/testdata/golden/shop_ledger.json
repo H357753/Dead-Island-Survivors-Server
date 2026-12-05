@@ -1,0 +1,5998 @@
+[
+  {
+    "product": "com.dsfishlabs.di7d.bundle.gems.1",
+    "shape": "cat1|r0|n1|gems0|lim0|daily0|gems",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 200,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 200,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.bundle.gems.1",
+    "shape": "cat1|r0|n1|gems0|lim0|daily0|gems",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 200,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ],
+      [
+        {
+          "amount": 200,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100400,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.bundle.gems.1",
+    "shape": "cat1|r0|n1|gems0|lim0|daily0|gems",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 200,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100200,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.box.epic",
+    "shape": "cat2|r0|n1|gems1|lim0|daily0|box",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.box.epic",
+    "shape": "cat2|r0|n1|gems1|lim0|daily0|box",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "b63fad84c8a28e9469a63e7969816119",
+          "numCards": 0
+        }
+      ],
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "b63fad84c8a28e9469a63e7969816119",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "b63fad84c8a28e9469a63e7969816119",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-b63fad-1",
+            "level": 0
+          },
+          {
+            "configId": "b63fad84c8a28e9469a63e7969816119",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-b63fad-2",
+            "level": 0
+          }
+        ],
+        "seq": 2
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99000,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.box.epic",
+    "shape": "cat2|r0|n1|gems1|lim0|daily0|box",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "b63fad84c8a28e9469a63e7969816119",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "b63fad84c8a28e9469a63e7969816119",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-b63fad-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99500,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.box.epic.island2",
+    "shape": "cat2|r0|n1|gems1|lim1|daily0|box",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.box.epic.island2",
+    "shape": "cat2|r0|n1|gems1|lim1|daily0|box",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "b63fad84c8a28e9469a63e7969816119",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "b63fad84c8a28e9469a63e7969816119",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-b63fad-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99500,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "0007cbc33b6636d4786be648e07b9e8e": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.box.epic.island2",
+    "shape": "cat2|r0|n1|gems1|lim1|daily0|box",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "b63fad84c8a28e9469a63e7969816119",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "b63fad84c8a28e9469a63e7969816119",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-b63fad-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99500,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "0007cbc33b6636d4786be648e07b9e8e": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.box.free",
+    "shape": "cat2|r0|n1|gems0|lim0|daily1|box",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "9e527c8d26c503e41b5a739d2c113429",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "9e527c8d26c503e41b5a739d2c113429",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-9e527c-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {
+          "e9444919f0a60417bbcd331edd00b30c": 1
+        }
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.box.free",
+    "shape": "cat2|r0|n1|gems0|lim0|daily1|box",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "alreadyPurchased"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "9e527c8d26c503e41b5a739d2c113429",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "9e527c8d26c503e41b5a739d2c113429",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-9e527c-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {
+          "e9444919f0a60417bbcd331edd00b30c": 1
+        }
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.box.free",
+    "shape": "cat2|r0|n1|gems0|lim0|daily1|box",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "9e527c8d26c503e41b5a739d2c113429",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "9e527c8d26c503e41b5a739d2c113429",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-9e527c-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {
+          "e9444919f0a60417bbcd331edd00b30c": 1
+        }
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.banzan1.npu",
+    "shape": "cat3|r0|n4|gems0|lim1|daily0|box+gems+item+item",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "b8a3c3ce944cb1d408de7fbe37977977",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "5ae25fe737e9c804783598cf09d4d634",
+          "numCards": 2
+        },
+        {
+          "amount": 150,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 150,
+        "items": {
+          "5ae25fe737e9c804783598cf09d4d634": {
+            "amount": 0,
+            "cards": 2,
+            "level": 1
+          },
+          "b8a3c3ce944cb1d408de7fbe37977977": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "57d4edeec3c74c343a9704441d7b3fd7": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.banzan1.npu",
+    "shape": "cat3|r0|n4|gems0|lim1|daily0|box+gems+item+item",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "b8a3c3ce944cb1d408de7fbe37977977",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "5ae25fe737e9c804783598cf09d4d634",
+          "numCards": 2
+        },
+        {
+          "amount": 150,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100150,
+        "items": {
+          "5ae25fe737e9c804783598cf09d4d634": {
+            "amount": 0,
+            "cards": 2,
+            "level": 1
+          },
+          "b8a3c3ce944cb1d408de7fbe37977977": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "57d4edeec3c74c343a9704441d7b3fd7": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.banzan1.npu",
+    "shape": "cat3|r0|n4|gems0|lim1|daily0|box+gems+item+item",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "b8a3c3ce944cb1d408de7fbe37977977",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "5ae25fe737e9c804783598cf09d4d634",
+          "numCards": 2
+        },
+        {
+          "amount": 150,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100150,
+        "items": {
+          "5ae25fe737e9c804783598cf09d4d634": {
+            "amount": 0,
+            "cards": 2,
+            "level": 1
+          },
+          "b8a3c3ce944cb1d408de7fbe37977977": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "57d4edeec3c74c343a9704441d7b3fd7": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.dayofthedead",
+    "shape": "cat3|r0|n3|gems0|lim0|daily0|box+item+worker",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b82f072401ddf3479bd34e0adb2f6b7",
+          "numCards": 8
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "ee727b2c32b2c73439896c9470106ed3",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee727b2c32b2c73439896c9470106ed3",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee727b-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          },
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.dayofthedead",
+    "shape": "cat3|r0|n3|gems0|lim0|daily0|box+item+worker",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b82f072401ddf3479bd34e0adb2f6b7",
+          "numCards": 8
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "ee727b2c32b2c73439896c9470106ed3",
+          "numCards": 0
+        }
+      ],
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b82f072401ddf3479bd34e0adb2f6b7",
+          "numCards": 8
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "ee727b2c32b2c73439896c9470106ed3",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee727b2c32b2c73439896c9470106ed3",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee727b-1",
+            "level": 0
+          },
+          {
+            "configId": "ee727b2c32b2c73439896c9470106ed3",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee727b-2",
+            "level": 0
+          }
+        ],
+        "seq": 2
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": {
+            "amount": 0,
+            "cards": 16,
+            "level": 1
+          },
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 3,
+            "level": 2
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.dayofthedead",
+    "shape": "cat3|r0|n3|gems0|lim0|daily0|box+item+worker",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b82f072401ddf3479bd34e0adb2f6b7",
+          "numCards": 8
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "ee727b2c32b2c73439896c9470106ed3",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee727b2c32b2c73439896c9470106ed3",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee727b-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          },
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.gem1",
+    "shape": "cat3|r0|n1|gems0|lim1|daily0|gems",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1500,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 1500,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "ccb68112d3a2e3040bb9385a0086f07b": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.gem1",
+    "shape": "cat3|r0|n1|gems0|lim1|daily0|gems",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1500,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 101500,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "ccb68112d3a2e3040bb9385a0086f07b": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.gem1",
+    "shape": "cat3|r0|n1|gems0|lim1|daily0|gems",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1500,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 101500,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "ccb68112d3a2e3040bb9385a0086f07b": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.halloween.big",
+    "shape": "cat3|r0|n4|gems0|lim0|daily0|box+item+item+item",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "6a2a10cbea02e7244ba8774b50437106",
+          "numCards": 6
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "dda1b3d9109741b4cbc76bbb6c7cf0f6",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "1ed3d276714ed1e43ba77da3bf7b29b7",
+          "numCards": 8
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "ee727b2c32b2c73439896c9470106ed3",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee727b2c32b2c73439896c9470106ed3",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee727b-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {
+          "1ed3d276714ed1e43ba77da3bf7b29b7": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          },
+          "6a2a10cbea02e7244ba8774b50437106": {
+            "amount": 0,
+            "cards": 6,
+            "level": 1
+          },
+          "dda1b3d9109741b4cbc76bbb6c7cf0f6": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.halloween.big",
+    "shape": "cat3|r0|n4|gems0|lim0|daily0|box+item+item+item",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "6a2a10cbea02e7244ba8774b50437106",
+          "numCards": 6
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "dda1b3d9109741b4cbc76bbb6c7cf0f6",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "1ed3d276714ed1e43ba77da3bf7b29b7",
+          "numCards": 8
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "ee727b2c32b2c73439896c9470106ed3",
+          "numCards": 0
+        }
+      ],
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "6a2a10cbea02e7244ba8774b50437106",
+          "numCards": 6
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "dda1b3d9109741b4cbc76bbb6c7cf0f6",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "1ed3d276714ed1e43ba77da3bf7b29b7",
+          "numCards": 8
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "ee727b2c32b2c73439896c9470106ed3",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee727b2c32b2c73439896c9470106ed3",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee727b-1",
+            "level": 0
+          },
+          {
+            "configId": "ee727b2c32b2c73439896c9470106ed3",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee727b-2",
+            "level": 0
+          }
+        ],
+        "seq": 2
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "1ed3d276714ed1e43ba77da3bf7b29b7": {
+            "amount": 0,
+            "cards": 16,
+            "level": 1
+          },
+          "6a2a10cbea02e7244ba8774b50437106": {
+            "amount": 0,
+            "cards": 12,
+            "level": 1
+          },
+          "dda1b3d9109741b4cbc76bbb6c7cf0f6": {
+            "amount": 0,
+            "cards": 16,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.halloween.big",
+    "shape": "cat3|r0|n4|gems0|lim0|daily0|box+item+item+item",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "6a2a10cbea02e7244ba8774b50437106",
+          "numCards": 6
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "dda1b3d9109741b4cbc76bbb6c7cf0f6",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "1ed3d276714ed1e43ba77da3bf7b29b7",
+          "numCards": 8
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "ee727b2c32b2c73439896c9470106ed3",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee727b2c32b2c73439896c9470106ed3",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee727b-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "1ed3d276714ed1e43ba77da3bf7b29b7": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          },
+          "6a2a10cbea02e7244ba8774b50437106": {
+            "amount": 0,
+            "cards": 6,
+            "level": 1
+          },
+          "dda1b3d9109741b4cbc76bbb6c7cf0f6": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.island.v210.island1",
+    "shape": "cat3|r0|n2|gems0|lim1|daily0|box+coins",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "ac50016a1a2fb3a4ca1562961e15055b",
+          "numCards": 0
+        },
+        {
+          "amount": 50000,
+          "itemConfigId": "0404921f06bb1ca46a90555443fcbb91",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ac50016a1a2fb3a4ca1562961e15055b",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ac5001-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 50000,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "67a8c162a69040541840033b2368aabc": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.island.v210.island1",
+    "shape": "cat3|r0|n2|gems0|lim1|daily0|box+coins",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "ac50016a1a2fb3a4ca1562961e15055b",
+          "numCards": 0
+        },
+        {
+          "amount": 50000,
+          "itemConfigId": "0404921f06bb1ca46a90555443fcbb91",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ac50016a1a2fb3a4ca1562961e15055b",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ac5001-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 150000,
+        "gems": 100000,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "67a8c162a69040541840033b2368aabc": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.island.v210.island1",
+    "shape": "cat3|r0|n2|gems0|lim1|daily0|box+coins",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "ac50016a1a2fb3a4ca1562961e15055b",
+          "numCards": 0
+        },
+        {
+          "amount": 50000,
+          "itemConfigId": "0404921f06bb1ca46a90555443fcbb91",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ac50016a1a2fb3a4ca1562961e15055b",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ac5001-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 150000,
+        "gems": 100000,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "67a8c162a69040541840033b2368aabc": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.logan1",
+    "shape": "cat3|r0|n3|gems0|lim0|daily0|box+item+item",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "b9f712c995c99af4999cf9f32f0b751f",
+          "numCards": 1
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "4b49d6df9bf22e54ea0fdbbceb964b4d",
+          "numCards": 1
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {
+          "4b49d6df9bf22e54ea0fdbbceb964b4d": {
+            "amount": 0,
+            "cards": 1,
+            "level": 1
+          },
+          "b9f712c995c99af4999cf9f32f0b751f": {
+            "amount": 0,
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.logan1",
+    "shape": "cat3|r0|n3|gems0|lim0|daily0|box+item+item",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "b9f712c995c99af4999cf9f32f0b751f",
+          "numCards": 1
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "4b49d6df9bf22e54ea0fdbbceb964b4d",
+          "numCards": 1
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        }
+      ],
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "b9f712c995c99af4999cf9f32f0b751f",
+          "numCards": 1
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "4b49d6df9bf22e54ea0fdbbceb964b4d",
+          "numCards": 1
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          },
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-2",
+            "level": 0
+          }
+        ],
+        "seq": 2
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "4b49d6df9bf22e54ea0fdbbceb964b4d": {
+            "amount": 0,
+            "cards": 2,
+            "level": 1
+          },
+          "b9f712c995c99af4999cf9f32f0b751f": {
+            "amount": 0,
+            "cards": 2,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.logan1",
+    "shape": "cat3|r0|n3|gems0|lim0|daily0|box+item+item",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "b9f712c995c99af4999cf9f32f0b751f",
+          "numCards": 1
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "4b49d6df9bf22e54ea0fdbbceb964b4d",
+          "numCards": 1
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "4b49d6df9bf22e54ea0fdbbceb964b4d": {
+            "amount": 0,
+            "cards": 1,
+            "level": 1
+          },
+          "b9f712c995c99af4999cf9f32f0b751f": {
+            "amount": 0,
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.loss.island1",
+    "shape": "cat3|r0|n1|gems1|lim1|daily0|box",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.loss.island1",
+    "shape": "cat3|r0|n1|gems1|lim1|daily0|box",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "ee6d07649e3584a419692a4c230aa7e5",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee6d07649e3584a419692a4c230aa7e5",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee6d07-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99701,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "bd901c4c5b16d2a4b9e08659e0a90b61": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.loss.island1",
+    "shape": "cat3|r0|n1|gems1|lim1|daily0|box",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "ee6d07649e3584a419692a4c230aa7e5",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee6d07649e3584a419692a4c230aa7e5",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee6d07-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99701,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "bd901c4c5b16d2a4b9e08659e0a90b61": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.loss.island2",
+    "shape": "cat3|r0|n1|gems0|lim1|daily0|box",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "ee6d07649e3584a419692a4c230aa7e5",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee6d07649e3584a419692a4c230aa7e5",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee6d07-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "0fad527eb3a2c264ba144c0332904fa7": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.loss.island2",
+    "shape": "cat3|r0|n1|gems0|lim1|daily0|box",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "ee6d07649e3584a419692a4c230aa7e5",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee6d07649e3584a419692a4c230aa7e5",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee6d07-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "0fad527eb3a2c264ba144c0332904fa7": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.loss.island2",
+    "shape": "cat3|r0|n1|gems0|lim1|daily0|box",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "ee6d07649e3584a419692a4c230aa7e5",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "ee6d07649e3584a419692a4c230aa7e5",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-ee6d07-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "0fad527eb3a2c264ba144c0332904fa7": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.starter.v210.island0",
+    "shape": "cat3|r0|n3|gems0|lim1|daily0|box+gems+item",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b82f072401ddf3479bd34e0adb2f6b7",
+          "numCards": 1
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 150,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 150,
+        "items": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": {
+            "amount": 0,
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "2312e39c3f2295b4da153d14d4762e05": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.starter.v210.island0",
+    "shape": "cat3|r0|n3|gems0|lim1|daily0|box+gems+item",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b82f072401ddf3479bd34e0adb2f6b7",
+          "numCards": 1
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 150,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100150,
+        "items": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": {
+            "amount": 0,
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "2312e39c3f2295b4da153d14d4762e05": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.starter.v210.island0",
+    "shape": "cat3|r0|n3|gems0|lim1|daily0|box+gems+item",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b82f072401ddf3479bd34e0adb2f6b7",
+          "numCards": 1
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 150,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100150,
+        "items": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": {
+            "amount": 0,
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "2312e39c3f2295b4da153d14d4762e05": 1
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.superkylie1",
+    "shape": "cat3|r0|n4|gems0|lim0|daily0|box+gems+item+item",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "7319f5b214a5a6d40bcfb5f1083aa647",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "7d8221e2146f63c4f9c024136f946a5a",
+          "numCards": 200
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 250,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 250,
+        "items": {
+          "7319f5b214a5a6d40bcfb5f1083aa647": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          },
+          "7d8221e2146f63c4f9c024136f946a5a": {
+            "amount": 0,
+            "cards": 200,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.superkylie1",
+    "shape": "cat3|r0|n4|gems0|lim0|daily0|box+gems+item+item",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "7319f5b214a5a6d40bcfb5f1083aa647",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "7d8221e2146f63c4f9c024136f946a5a",
+          "numCards": 200
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 250,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ],
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "7319f5b214a5a6d40bcfb5f1083aa647",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "7d8221e2146f63c4f9c024136f946a5a",
+          "numCards": 200
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 250,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          },
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-2",
+            "level": 0
+          }
+        ],
+        "seq": 2
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100500,
+        "items": {
+          "7319f5b214a5a6d40bcfb5f1083aa647": {
+            "amount": 0,
+            "cards": 16,
+            "level": 1
+          },
+          "7d8221e2146f63c4f9c024136f946a5a": {
+            "amount": 0,
+            "cards": 400,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.superkylie1",
+    "shape": "cat3|r0|n4|gems0|lim0|daily0|box+gems+item+item",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "7319f5b214a5a6d40bcfb5f1083aa647",
+          "numCards": 8
+        },
+        {
+          "amount": 0,
+          "itemConfigId": "7d8221e2146f63c4f9c024136f946a5a",
+          "numCards": 200
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 250,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100250,
+        "items": {
+          "7319f5b214a5a6d40bcfb5f1083aa647": {
+            "amount": 0,
+            "cards": 8,
+            "level": 1
+          },
+          "7d8221e2146f63c4f9c024136f946a5a": {
+            "amount": 0,
+            "cards": 200,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.worker",
+    "shape": "cat3|r0|n3|gems0|lim1|daily0|box+item+worker",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 10,
+          "itemConfigId": "cf4b6de613e002f40bdaec5977e138da",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          },
+          "cf4b6de613e002f40bdaec5977e138da": {
+            "amount": 10,
+            "cards": 0
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "bb2014b1b52d06643bd96d68774cc01b": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.worker",
+    "shape": "cat3|r0|n3|gems0|lim1|daily0|box+item+worker",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 10,
+          "itemConfigId": "cf4b6de613e002f40bdaec5977e138da",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          },
+          "cf4b6de613e002f40bdaec5977e138da": {
+            "amount": 10,
+            "cards": 0
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "bb2014b1b52d06643bd96d68774cc01b": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.worker",
+    "shape": "cat3|r0|n3|gems0|lim1|daily0|box+item+worker",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 1,
+          "itemConfigId": "6411a66fb65840449ade4ee5d1559d95",
+          "numCards": 0
+        },
+        {
+          "amount": 10,
+          "itemConfigId": "cf4b6de613e002f40bdaec5977e138da",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "boxes.json": {
+        "instances": [
+          {
+            "configId": "6411a66fb65840449ade4ee5d1559d95",
+            "done": false,
+            "islandIndex": 0,
+            "itemId": "box-6411a6-1",
+            "level": 0
+          }
+        ],
+        "seq": 1
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          },
+          "cf4b6de613e002f40bdaec5977e138da": {
+            "amount": 10,
+            "cards": 0
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "bb2014b1b52d06643bd96d68774cc01b": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.worker.npu",
+    "shape": "cat3|r0|n3|gems0|lim1|daily0|gems+item+worker",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 150,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        },
+        {
+          "amount": 10,
+          "itemConfigId": "cf4b6de613e002f40bdaec5977e138da",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 150,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          },
+          "cf4b6de613e002f40bdaec5977e138da": {
+            "amount": 10,
+            "cards": 0
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "fa7d1b261946ea34091ab872c1f246f7": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.worker.npu",
+    "shape": "cat3|r0|n3|gems0|lim1|daily0|gems+item+worker",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 150,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        },
+        {
+          "amount": 10,
+          "itemConfigId": "cf4b6de613e002f40bdaec5977e138da",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100150,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          },
+          "cf4b6de613e002f40bdaec5977e138da": {
+            "amount": 10,
+            "cards": 0
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "fa7d1b261946ea34091ab872c1f246f7": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.bundle.worker.npu",
+    "shape": "cat3|r0|n3|gems0|lim1|daily0|gems+item+worker",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        },
+        {
+          "amount": 150,
+          "itemConfigId": "c245f78c0be83be43b34656f0a25b4a0",
+          "numCards": 0
+        },
+        {
+          "amount": 10,
+          "itemConfigId": "cf4b6de613e002f40bdaec5977e138da",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100150,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          },
+          "cf4b6de613e002f40bdaec5977e138da": {
+            "amount": 10,
+            "cards": 0
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "fa7d1b261946ea34091ab872c1f246f7": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.card.flamer",
+    "shape": "cat4|r0|n1|gems0|lim0|daily0|card",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.card.flamer",
+    "shape": "cat4|r0|n1|gems0|lim0|daily0|card",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "alreadyPurchased"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "8c99ddd78150d4e468661107bab51b57",
+          "numCards": 1
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 99950,
+        "gems": 100000,
+        "items": {
+          "8c99ddd78150d4e468661107bab51b57": {
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {
+          "8c99ddd78150d4e468661107bab51b57": 1
+        },
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.card.flamer",
+    "shape": "cat4|r0|n1|gems0|lim0|daily0|card",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "8c99ddd78150d4e468661107bab51b57",
+          "numCards": 1
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 99950,
+        "gems": 100000,
+        "items": {
+          "8c99ddd78150d4e468661107bab51b57": {
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {
+          "8c99ddd78150d4e468661107bab51b57": 1
+        },
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.card.paintrain",
+    "shape": "cat4|r3|n1|gems0|lim0|daily0|card",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.card.paintrain",
+    "shape": "cat4|r3|n1|gems0|lim0|daily0|card",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "alreadyPurchased"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b49d6df9bf22e54ea0fdbbceb964b4d",
+          "numCards": 1
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99500,
+        "items": {
+          "4b49d6df9bf22e54ea0fdbbceb964b4d": {
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {
+          "4b49d6df9bf22e54ea0fdbbceb964b4d": 1
+        },
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.card.paintrain",
+    "shape": "cat4|r3|n1|gems0|lim0|daily0|card",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b49d6df9bf22e54ea0fdbbceb964b4d",
+          "numCards": 1
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99500,
+        "items": {
+          "4b49d6df9bf22e54ea0fdbbceb964b4d": {
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {
+          "4b49d6df9bf22e54ea0fdbbceb964b4d": 1
+        },
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.card.shockingblow",
+    "shape": "cat4|r2|n1|gems0|lim0|daily0|card",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.card.shockingblow",
+    "shape": "cat4|r2|n1|gems0|lim0|daily0|card",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "alreadyPurchased"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "b1c2e5caadf68044c83791d418680630",
+          "numCards": 1
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 98500,
+        "gems": 100000,
+        "items": {
+          "b1c2e5caadf68044c83791d418680630": {
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {
+          "b1c2e5caadf68044c83791d418680630": 1
+        },
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.card.shockingblow",
+    "shape": "cat4|r2|n1|gems0|lim0|daily0|card",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "b1c2e5caadf68044c83791d418680630",
+          "numCards": 1
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 98500,
+        "gems": 100000,
+        "items": {
+          "b1c2e5caadf68044c83791d418680630": {
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {
+          "b1c2e5caadf68044c83791d418680630": 1
+        },
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.cash.xs",
+    "shape": "cat1|r0|n1|gems1|lim0|daily0|coins",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.cash.xs",
+    "shape": "cat1|r0|n1|gems1|lim0|daily0|coins",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1000,
+          "itemConfigId": "0404921f06bb1ca46a90555443fcbb91",
+          "numCards": 0
+        }
+      ],
+      [
+        {
+          "amount": 1000,
+          "itemConfigId": "0404921f06bb1ca46a90555443fcbb91",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 102000,
+        "gems": 99986,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.cash.xs",
+    "shape": "cat1|r0|n1|gems1|lim0|daily0|coins",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1000,
+          "itemConfigId": "0404921f06bb1ca46a90555443fcbb91",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 101000,
+        "gems": 99993,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.offer.energydrink",
+    "shape": "cat2|r0|n1|gems1|lim0|daily0|item",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.offer.energydrink",
+    "shape": "cat2|r0|n1|gems1|lim0|daily0|item",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 10,
+          "itemConfigId": "cf4b6de613e002f40bdaec5977e138da",
+          "numCards": 0
+        }
+      ],
+      [
+        {
+          "amount": 10,
+          "itemConfigId": "cf4b6de613e002f40bdaec5977e138da",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99960,
+        "items": {
+          "cf4b6de613e002f40bdaec5977e138da": {
+            "amount": 20,
+            "cards": 0
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.offer.energydrink",
+    "shape": "cat2|r0|n1|gems1|lim0|daily0|item",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 10,
+          "itemConfigId": "cf4b6de613e002f40bdaec5977e138da",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99980,
+        "items": {
+          "cf4b6de613e002f40bdaec5977e138da": {
+            "amount": 10,
+            "cards": 0
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.offer.worker.02",
+    "shape": "cat2|r0|n1|gems1|lim1|daily0|worker",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.offer.worker.02",
+    "shape": "cat2|r0|n1|gems1|lim1|daily0|worker",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99401,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "7858387350eade44f8d894121a183b23": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.offer.worker.02",
+    "shape": "cat2|r0|n1|gems1|lim1|daily0|worker",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 99401,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "7858387350eade44f8d894121a183b23": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.offer.worker.02.appstore",
+    "shape": "cat2|r0|n1|gems0|lim1|daily0|worker",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "ddbb10ffa72da1045bc38df38d2228e9": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.offer.worker.02.appstore",
+    "shape": "cat2|r0|n1|gems0|lim1|daily0|worker",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "ddbb10ffa72da1045bc38df38d2228e9": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.offer.worker.02.appstore",
+    "shape": "cat2|r0|n1|gems0|lim1|daily0|worker",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 2
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "ddbb10ffa72da1045bc38df38d2228e9": 1
+      },
+      "workers.json": {
+        "count": 2
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.premiummode.big",
+    "shape": "cat3|r0|n1|gems0|lim1|daily0|worker",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 4
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "335b3288c4393d34298296dfb8593076": 1
+      },
+      "workers.json": {
+        "count": 4
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.premiummode.big",
+    "shape": "cat3|r0|n1|gems0|lim1|daily0|worker",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "purchaseLimit"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 4
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "335b3288c4393d34298296dfb8593076": 1
+      },
+      "workers.json": {
+        "count": 4
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.premiummode.big",
+    "shape": "cat3|r0|n1|gems0|lim1|daily0|worker",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 1,
+          "itemConfigId": "955f65c2f40709148a3eeff4da18d7dc",
+          "numCards": 0
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 100000,
+        "gems": 100000,
+        "items": {
+          "955f65c2f40709148a3eeff4da18d7dc": {
+            "amount": 2,
+            "level": 4
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      },
+      "shop_purchases.json": {
+        "335b3288c4393d34298296dfb8593076": 1
+      },
+      "workers.json": {
+        "count": 4
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.shopcard.morgan.premium",
+    "shape": "cat4|r1|n1|gems0|lim0|daily0|card",
+    "scenario": "broke",
+    "calls": 1,
+    "errors": [
+      "affordable"
+    ],
+    "rewards": [
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "shop_bank.json": {
+        "coins": 0,
+        "gems": 0,
+        "items": {}
+      },
+      "shop_daily.json": {
+        "cards": {},
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.shopcard.morgan.premium",
+    "shape": "cat4|r1|n1|gems0|lim0|daily0|card",
+    "scenario": "repeat",
+    "calls": 2,
+    "errors": [
+      "",
+      "alreadyPurchased"
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b82f072401ddf3479bd34e0adb2f6b7",
+          "numCards": 1
+        }
+      ],
+      null
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 99700,
+        "gems": 100000,
+        "items": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": {
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": 1
+        },
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  },
+  {
+    "product": "com.dsfishlabs.di7d.offers.shopcard.morgan.premium",
+    "shape": "cat4|r1|n1|gems0|lim0|daily0|card",
+    "scenario": "rich",
+    "calls": 1,
+    "errors": [
+      ""
+    ],
+    "rewards": [
+      [
+        {
+          "amount": 0,
+          "itemConfigId": "4b82f072401ddf3479bd34e0adb2f6b7",
+          "numCards": 1
+        }
+      ]
+    ],
+    "files": {
+      "bonus_box.json": {
+        "openedDay": "«day»",
+        "openedToday": 0
+      },
+      "camp_items.json": {
+        "c95d38a3584b7da428ed7d3d7d439b98": [
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-25-46",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 25,
+              "positionY": 46
+            }
+          },
+          {
+            "boostLevel": 0,
+            "campLayoutId": "c95d38a3584b7da428ed7d3d7d439b98",
+            "configId": "ce3da73cf3d46bc4e815ad27d048248a",
+            "island": "5dd065cdce6f9fa469755238ff44af37",
+            "itemId": "camp-starter-22-40",
+            "level": 1,
+            "metalPaid": 0,
+            "placement": {
+              "itemDirection": 270,
+              "positionX": 22,
+              "positionY": 40
+            }
+          }
+        ]
+      },
+      "shop_bank.json": {
+        "coins": 99700,
+        "gems": 100000,
+        "items": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": {
+            "cards": 1,
+            "level": 1
+          }
+        }
+      },
+      "shop_daily.json": {
+        "cards": {
+          "4b82f072401ddf3479bd34e0adb2f6b7": 1
+        },
+        "day": "«day»",
+        "freeBoxes": {}
+      }
+    }
+  }
+]
