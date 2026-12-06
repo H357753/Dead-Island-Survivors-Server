@@ -13,7 +13,6 @@ Android 游戏 Dead Island: Survivors 的本地服务端复活工程。PC 上跑
 ```
 
 服务端启停、日志、存档与数值调整都在面板里；开发时改代码后自动重建重启用
-`tools\watch_server.ps1`（原 `监听重启服务器.bat` 已归档）。
 
 文档导航见 [docs/README.md §6](docs/README.md)，归档账本见 [docs/历史归档/过时内容账本.md](docs/历史归档/过时内容账本.md)。
 
